@@ -1,0 +1,23 @@
+{
+    "model": "BM25",
+    "processing_version": "v1_pos_aware_lemmatization",
+    "documents_count": 522931,
+    "empty_processed_documents": 218,
+    "total_tokens": 2953468,
+    "average_document_length": 5.647911483541805,
+    "min_document_length": 0,
+    "max_document_length": 105,
+    "parameters": {
+        "k1": 1.5,
+        "b": 0.75,
+        "k1_meaning": "Controls term frequency saturation",
+        "b_meaning": "Controls document length normalization"
+    },
+    "notes": [
+        "BM25 is used as a lexical ranking model.",
+        "Default parameters k1=1.5 and b=0.75 are used as a standard baseline.",
+        "Later evaluation can compare parameter variants.",
+        "TF-IDF and BM25 scores should not be directly mixed; RRF can be used later for hybrid ranking."
+    ],
+    "created_at": "2026-06-14T16:22:05"
+}

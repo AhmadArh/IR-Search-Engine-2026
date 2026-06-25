@@ -1,0 +1,25 @@
+{
+    "title": "TF-IDF vs BM25 Offline Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": null,
+    "evaluated_queries_count": 10000,
+    "models": {
+        "TF-IDF": {
+            "precision@10": 0.10806000000000832,
+            "recall@10": 0.8120390927289491,
+            "ap@10": 0.6570943206884589,
+            "mrr@10": 0.6998830158730129,
+            "ndcg@10": 0.7072157586075255
+        },
+        "BM25": {
+            "precision@10": 0.11304000000000398,
+            "recall@10": 0.8450059302355954,
+            "ap@10": 0.6918288371283673,
+            "mrr@10": 0.7323890079365039,
+            "ndcg@10": 0.7413328995173911
+        }
+    },
+    "note": "Evaluation is performed using qrels from the dataset. Precision@K and Recall@K measure relevance in the top K results. MAP@K and nDCG@K are used because ranked retrieval systems should be evaluated with ranking-aware metrics.",
+    "created_at": "2026-06-15T13:43:25"
+}

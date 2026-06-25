@@ -1,0 +1,45 @@
+{
+    "title": "Query Refinement + Embedding-FAISS Offline Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "faiss_vectors": 522931,
+    "documents_count": 522931,
+    "query_refinement": {
+        "spelling_correction": true,
+        "wordnet_expansion": false,
+        "manual_expansion": true,
+        "preprocessing": "v1_pos_aware_lemmatization"
+    },
+    "models": {
+        "Embedding-Original": {
+            "precision@10": 0.18159999999999943,
+            "recall@10": 0.9040577431328604,
+            "f1@10": 0.2660352358987799,
+            "map@10": 0.763764920005039,
+            "mrr@10": 0.8263587301587303,
+            "ndcg@10": 0.8215982531138936
+        },
+        "Embedding-Refined": {
+            "precision@10": 0.154,
+            "recall@10": 0.7812340267173967,
+            "f1@10": 0.226409172801032,
+            "map@10": 0.6301937537792891,
+            "mrr@10": 0.69745873015873,
+            "ndcg@10": 0.6911921144664138
+        },
+        "Embedding-Expanded": {
+            "precision@10": 0.14959999999999996,
+            "recall@10": 0.7672494198513945,
+            "f1@10": 0.22091491302824834,
+            "map@10": 0.6233422628495838,
+            "mrr@10": 0.6954539682539682,
+            "ndcg@10": 0.6829742326556454
+        }
+    },
+    "best_variant_by_map": "Embedding-Original",
+    "note": "This evaluation compares Embedding-FAISS search before and after Query Refinement. Embedding-Original uses the raw query text. Embedding-Refined uses spelling correction and preprocessing. Embedding-Expanded uses refined tokens plus manual expansion terms. Evaluation compares retrieved doc_ids with qrels. On clean benchmark queries, refinement may not always improve all metrics, but it is valuable for noisy real user queries with spelling mistakes.",
+    "created_at": "2026-06-16T14:09:00"
+}

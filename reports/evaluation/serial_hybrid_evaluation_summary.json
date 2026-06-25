@@ -1,0 +1,39 @@
+{
+    "title": "Serial Hybrid Retrieval Offline Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "candidate_pool_size": 500,
+    "max_candidates_for_rerank": 1000,
+    "serial_hybrid_strategy": "First-stage lexical retrieval generates candidates, then Embedding similarity re-ranks only those candidates.",
+    "models": {
+        "Serial-BM25-Embedding": {
+            "precision@10": 0.1765999999999996,
+            "recall@10": 0.8837096228321085,
+            "f1@10": 0.2590993354446558,
+            "map@10": 0.7529461378810783,
+            "mrr@10": 0.820893650793651,
+            "ndcg@10": 0.8092514481893014
+        },
+        "Serial-TFIDF-Embedding": {
+            "precision@10": 0.1755999999999996,
+            "recall@10": 0.879278598301084,
+            "f1@10": 0.2577024769883546,
+            "map@10": 0.7486739619551525,
+            "mrr@10": 0.8163333333333334,
+            "ndcg@10": 0.8049902497918993
+        },
+        "Serial-Union-Embedding": {
+            "precision@10": 0.1765999999999996,
+            "recall@10": 0.8843096228321086,
+            "f1@10": 0.25916600211132246,
+            "map@10": 0.751964292642983,
+            "mrr@10": 0.8194888888888889,
+            "ndcg@10": 0.8085755713653935
+        }
+    },
+    "best_model_by_map": "Serial-BM25-Embedding",
+    "note": "This evaluation implements Serial Hybrid Retrieval. Unlike Parallel Hybrid RRF, where TF-IDF, BM25, and Embedding retrieve independently and results are fused, Serial Hybrid first generates a candidate set using a lexical model or a lexical union, then re-ranks those candidates using embedding cosine similarity. This satisfies the serial hybrid requirement and provides a comparison between BM25 candidates, TF-IDF candidates, and TF-IDF+BM25 union candidates.",
+    "created_at": "2026-06-16T14:48:18"
+}

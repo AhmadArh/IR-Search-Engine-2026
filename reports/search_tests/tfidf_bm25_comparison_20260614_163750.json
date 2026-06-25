@@ -1,0 +1,176 @@
+{
+    "query": "what is the story of kohinoor diamond",
+    "tfidf_processed_query": "story kohinoor diamond",
+    "bm25_processed_query": "story kohinoor diamond",
+    "top_k": 10,
+    "tfidf_doc_ids": [
+        "3",
+        "213547",
+        "380197",
+        "210772",
+        "32881",
+        "4",
+        "273686",
+        "273687",
+        "240661",
+        "514759"
+    ],
+    "bm25_doc_ids": [
+        "3",
+        "380197",
+        "213547",
+        "4",
+        "273687",
+        "210772",
+        "273686",
+        "32881",
+        "514759",
+        "317428"
+    ],
+    "common_doc_ids_count": 9,
+    "common_doc_ids": [
+        "4",
+        "210772",
+        "273687",
+        "32881",
+        "514759",
+        "273686",
+        "380197",
+        "213547",
+        "3"
+    ],
+    "comparison": [
+        {
+            "rank": 1,
+            "tfidf": {
+                "doc_id": "3",
+                "score": 0.9686152338981628,
+                "raw_text": "What is the story of Kohinoor (Koh-i-Noor) Diamond?"
+            },
+            "bm25": {
+                "doc_id": "3",
+                "score": 32.4666891363762,
+                "raw_text": "What is the story of Kohinoor (Koh-i-Noor) Diamond?"
+            }
+        },
+        {
+            "rank": 2,
+            "tfidf": {
+                "doc_id": "213547",
+                "score": 0.7611189484596252,
+                "raw_text": "What if Kohinoor diamond comes back to India?"
+            },
+            "bm25": {
+                "doc_id": "380197",
+                "score": 21.464194548386047,
+                "raw_text": "What are some interesting facts about Kohinoor diamond?"
+            }
+        },
+        {
+            "rank": 3,
+            "tfidf": {
+                "doc_id": "380197",
+                "score": 0.7513559460639954,
+                "raw_text": "What are some interesting facts about Kohinoor diamond?"
+            },
+            "bm25": {
+                "doc_id": "213547",
+                "score": 19.66093576698099,
+                "raw_text": "What if Kohinoor diamond comes back to India?"
+            }
+        },
+        {
+            "rank": 4,
+            "tfidf": {
+                "doc_id": "210772",
+                "score": 0.7485917806625366,
+                "raw_text": "Will India ever get its Kohinoor diamond back?"
+            },
+            "bm25": {
+                "doc_id": "4",
+                "score": 19.022968601141425,
+                "raw_text": "What would happen if the Indian government stole the Kohinoor (Koh-i-Noor) diamond back?"
+            }
+        },
+        {
+            "rank": 5,
+            "tfidf": {
+                "doc_id": "32881",
+                "score": 0.7378847599029541,
+                "raw_text": "Why can't India get its Kohinoor diamond back?"
+            },
+            "bm25": {
+                "doc_id": "273687",
+                "score": 18.13718692477079,
+                "raw_text": "Why won't Britain return the Koh-i-Noor Diamond to India?"
+            }
+        },
+        {
+            "rank": 6,
+            "tfidf": {
+                "doc_id": "4",
+                "score": 0.7197054028511047,
+                "raw_text": "What would happen if the Indian government stole the Kohinoor (Koh-i-Noor) diamond back?"
+            },
+            "bm25": {
+                "doc_id": "210772",
+                "score": 18.13718692477079,
+                "raw_text": "Will India ever get its Kohinoor diamond back?"
+            }
+        },
+        {
+            "rank": 7,
+            "tfidf": {
+                "doc_id": "273686",
+                "score": 0.6647657155990601,
+                "raw_text": "Why England is not returning Kohinoor Diamond back to India?"
+            },
+            "bm25": {
+                "doc_id": "273686",
+                "score": 18.13718692477079,
+                "raw_text": "Why England is not returning Kohinoor Diamond back to India?"
+            }
+        },
+        {
+            "rank": 8,
+            "tfidf": {
+                "doc_id": "273687",
+                "score": 0.6461368799209595,
+                "raw_text": "Why won't Britain return the Koh-i-Noor Diamond to India?"
+            },
+            "bm25": {
+                "doc_id": "32881",
+                "score": 18.13718692477079,
+                "raw_text": "Why can't India get its Kohinoor diamond back?"
+            }
+        },
+        {
+            "rank": 9,
+            "tfidf": {
+                "doc_id": "240661",
+                "score": 0.5677642226219177,
+                "raw_text": "Diamond is a paramagnet?paramagnet"
+            },
+            "bm25": {
+                "doc_id": "514759",
+                "score": 12.94786947004849,
+                "raw_text": "What is a diamond?"
+            }
+        },
+        {
+            "rank": 10,
+            "tfidf": {
+                "doc_id": "514759",
+                "score": 0.5677642226219177,
+                "raw_text": "What is a diamond?"
+            },
+            "bm25": {
+                "doc_id": "317428",
+                "score": 12.092988361275982,
+                "raw_text": "What differentiate natural diamonds from synthetic diamonds?"
+            }
+        }
+    ],
+    "note": "TF-IDF and BM25 scores are not directly comparable because they are on different scales. Compare rankings or use rank-based fusion such as RRF later.",
+    "created_at": "2026-06-14T16:37:50"
+}

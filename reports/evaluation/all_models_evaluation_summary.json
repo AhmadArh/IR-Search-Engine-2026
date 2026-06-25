@@ -1,0 +1,36 @@
+{
+    "title": "All Models Offline Evaluation Comparison",
+    "top_k": 10,
+    "evaluated_queries_count": 500,
+    "models": {
+        "TF-IDF": {
+            "precision@10": 0.13840000000000027,
+            "recall@10": 0.7455916931371044,
+            "map@10": 0.5891852258125474,
+            "mrr@10": 0.6795031746031746,
+            "ndcg@10": 0.6547871065986539
+        },
+        "BM25": {
+            "precision@10": 0.1424000000000002,
+            "recall@10": 0.7684081315983243,
+            "map@10": 0.6133721900982615,
+            "mrr@10": 0.6947523809523806,
+            "ndcg@10": 0.6772498197128084
+        },
+        "Hybrid-RRF": {
+            "precision@10": 0.14380000000000015,
+            "recall@10": 0.7675000901769412,
+            "map@10": 0.6097582133408918,
+            "mrr@10": 0.6992015873015872,
+            "ndcg@10": 0.6760284159696063
+        },
+        "Embedding-FAISS": {
+            "precision@10": 0.18159999999999943,
+            "recall@10": 0.9040577431328604,
+            "map@10": 0.763764920005039,
+            "mrr@10": 0.8263587301587303,
+            "ndcg@10": 0.8215982531138936
+        }
+    },
+    "note": "This comparison combines TF-IDF, BM25, Hybrid-RRF, and Embedding-FAISS evaluation results on the same 500-query evaluation setting."
+}

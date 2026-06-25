@@ -1,0 +1,66 @@
+{
+    "title": "All Models Evaluation Comparison with Weighted Hybrid",
+    "top_k": 10,
+    "evaluated_queries_count": 500,
+    "metrics": [
+        "precision@10",
+        "recall@10",
+        "f1@10",
+        "map@10",
+        "mrr@10",
+        "ndcg@10"
+    ],
+    "models": {
+        "TF-IDF": {
+            "precision@10": 0.13840000000000027,
+            "recall@10": 0.7455916931371044,
+            "f1@10": 0.2068174756127793,
+            "map@10": 0.5891852258125474,
+            "mrr@10": 0.6795031746031746,
+            "ndcg@10": 0.6547871065986539
+        },
+        "BM25": {
+            "precision@10": 0.1424000000000002,
+            "recall@10": 0.7684081315983243,
+            "f1@10": 0.21336833670926503,
+            "map@10": 0.6133721900982615,
+            "mrr@10": 0.6947523809523806,
+            "ndcg@10": 0.6772498197128084
+        },
+        "Hybrid-RRF-2": {
+            "precision@10": 0.14380000000000015,
+            "recall@10": 0.7675000901769412,
+            "f1@10": 0.21440266852404777,
+            "map@10": 0.6097582133408918,
+            "mrr@10": 0.6992015873015872,
+            "ndcg@10": 0.6760284159696063
+        },
+        "Hybrid-RRF-3": {
+            "precision@10": 0.15899999999999984,
+            "recall@10": 0.8264363513902283,
+            "f1@10": 0.23633930073224976,
+            "map@10": 0.6915031635802465,
+            "mrr@10": 0.7762380952380946,
+            "ndcg@10": 0.7527368722802567
+        },
+        "Weighted-Hybrid-RRF-3": {
+            "precision@10": 0.17199999999999954,
+            "recall@10": 0.876615397674741,
+            "f1@10": 0.254113384527454,
+            "map@10": 0.7337189128243885,
+            "mrr@10": 0.8105825396825395,
+            "ndcg@10": 0.7951916633790369
+        },
+        "Embedding-FAISS": {
+            "precision@10": 0.18159999999999943,
+            "recall@10": 0.9040577431328604,
+            "f1@10": 0.2660352358987799,
+            "map@10": 0.763764920005039,
+            "mrr@10": 0.8263587301587303,
+            "ndcg@10": 0.8215982531138936
+        }
+    },
+    "best_model_observed": "Embedding-FAISS",
+    "best_hybrid_observed": "Weighted-Hybrid-RRF-3",
+    "note": "This comparison includes TF-IDF, BM25, two-model Hybrid-RRF, equal-weight three-model Hybrid-RRF, weighted three-model Hybrid-RRF, and Embedding-FAISS. The weighted hybrid uses TF-IDF=0.5, BM25=0.7, and Embedding=2.0. The chart includes Precision@10, Recall@10, F1@10, MAP@10, MRR@10, and nDCG@10."
+}

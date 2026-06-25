@@ -1,0 +1,174 @@
+{
+    "query": "which books are best to learn calculus",
+    "tfidf_processed_query": "book best learn calculus",
+    "bm25_processed_query": "book best learn calculus",
+    "top_k": 10,
+    "tfidf_doc_ids": [
+        "165790",
+        "462678",
+        "390527",
+        "462679",
+        "197248",
+        "36425",
+        "71915",
+        "481687",
+        "443340",
+        "71914"
+    ],
+    "bm25_doc_ids": [
+        "71915",
+        "165790",
+        "481687",
+        "448674",
+        "298960",
+        "71914",
+        "443340",
+        "22333",
+        "390527",
+        "462678"
+    ],
+    "common_doc_ids_count": 7,
+    "common_doc_ids": [
+        "462678",
+        "443340",
+        "165790",
+        "390527",
+        "481687",
+        "71914",
+        "71915"
+    ],
+    "comparison": [
+        {
+            "rank": 1,
+            "tfidf": {
+                "doc_id": "165790",
+                "score": 0.907576322555542,
+                "raw_text": "What are the best calculus books?"
+            },
+            "bm25": {
+                "doc_id": "71915",
+                "score": 18.71592044133912,
+                "raw_text": "What is a recommended book for learning calculus?"
+            }
+        },
+        {
+            "rank": 2,
+            "tfidf": {
+                "doc_id": "462678",
+                "score": 0.8470462560653687,
+                "raw_text": "How do I learn Calculus on my own?"
+            },
+            "bm25": {
+                "doc_id": "165790",
+                "score": 18.651296892930127,
+                "raw_text": "What are the best calculus books?"
+            }
+        },
+        {
+            "rank": 3,
+            "tfidf": {
+                "doc_id": "390527",
+                "score": 0.8470462560653687,
+                "raw_text": "How can I learn calculus by myself?"
+            },
+            "bm25": {
+                "doc_id": "481687",
+                "score": 18.260623898090333,
+                "raw_text": "What is the best book to learn calculus with model answers?"
+            }
+        },
+        {
+            "rank": 4,
+            "tfidf": {
+                "doc_id": "462679",
+                "score": 0.8470462560653687,
+                "raw_text": "Can I learn Calculus on my own?"
+            },
+            "bm25": {
+                "doc_id": "448674",
+                "score": 17.143550799802263,
+                "raw_text": "What are some good books for learning advanced calculus?"
+            }
+        },
+        {
+            "rank": 5,
+            "tfidf": {
+                "doc_id": "197248",
+                "score": 0.8242500424385071,
+                "raw_text": "Which is the best way to learn calculus?"
+            },
+            "bm25": {
+                "doc_id": "298960",
+                "score": 16.940640019555197,
+                "raw_text": "Which is the best book for differential calculus?"
+            }
+        },
+        {
+            "rank": 6,
+            "tfidf": {
+                "doc_id": "36425",
+                "score": 0.8242500424385071,
+                "raw_text": "What is the best way to learn calculus?"
+            },
+            "bm25": {
+                "doc_id": "71914",
+                "score": 16.940640019555197,
+                "raw_text": "What are the best book for learning calculus?"
+            }
+        },
+        {
+            "rank": 7,
+            "tfidf": {
+                "doc_id": "71915",
+                "score": 0.79524165391922,
+                "raw_text": "What is a recommended book for learning calculus?"
+            },
+            "bm25": {
+                "doc_id": "443340",
+                "score": 16.940640019555197,
+                "raw_text": "What books are best for learning calculus?"
+            }
+        },
+        {
+            "rank": 8,
+            "tfidf": {
+                "doc_id": "481687",
+                "score": 0.7909502983093262,
+                "raw_text": "What is the best book to learn calculus with model answers?"
+            },
+            "bm25": {
+                "doc_id": "22333",
+                "score": 16.940640019555197,
+                "raw_text": "Which is the best book for tensor calculus?"
+            }
+        },
+        {
+            "rank": 9,
+            "tfidf": {
+                "doc_id": "443340",
+                "score": 0.7448433637619019,
+                "raw_text": "What books are best for learning calculus?"
+            },
+            "bm25": {
+                "doc_id": "390527",
+                "score": 16.843274317418075,
+                "raw_text": "How can I learn calculus by myself?"
+            }
+        },
+        {
+            "rank": 10,
+            "tfidf": {
+                "doc_id": "71914",
+                "score": 0.7448433637619019,
+                "raw_text": "What are the best book for learning calculus?"
+            },
+            "bm25": {
+                "doc_id": "462678",
+                "score": 16.843274317418075,
+                "raw_text": "How do I learn Calculus on my own?"
+            }
+        }
+    ],
+    "note": "TF-IDF and BM25 scores are not directly comparable because they are on different scales. Compare rankings or use rank-based fusion such as RRF later.",
+    "created_at": "2026-06-14T16:45:25"
+}

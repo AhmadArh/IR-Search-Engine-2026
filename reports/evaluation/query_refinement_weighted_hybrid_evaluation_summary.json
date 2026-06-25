@@ -1,0 +1,50 @@
+{
+    "title": "Query Refinement + Weighted Three-Model Hybrid RRF Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "cache_top_k_for_original_queries": 100,
+    "candidate_pool_size": 100,
+    "rrf_k": 60,
+    "weights": {
+        "tfidf_weight": 0.5,
+        "bm25_weight": 0.7,
+        "embedding_weight": 2.0
+    },
+    "query_refinement": {
+        "spelling_correction": true,
+        "wordnet_expansion": false,
+        "manual_expansion": true,
+        "preprocessing": "v1_pos_aware_lemmatization"
+    },
+    "models": {
+        "Weighted-Hybrid-Original": {
+            "precision@10": 0.17199999999999954,
+            "recall@10": 0.876615397674741,
+            "f1@10": 0.254113384527454,
+            "map@10": 0.7337189128243885,
+            "mrr@10": 0.8105825396825395,
+            "ndcg@10": 0.7951916633790369
+        },
+        "Weighted-Hybrid-Refined": {
+            "precision@10": 0.15699999999999997,
+            "recall@10": 0.8034812635815801,
+            "f1@10": 0.2318851952054581,
+            "map@10": 0.6398997222222219,
+            "mrr@10": 0.7153873015873013,
+            "ndcg@10": 0.7058767735076639
+        },
+        "Weighted-Hybrid-Expanded": {
+            "precision@10": 0.15400000000000005,
+            "recall@10": 0.7942987214419172,
+            "f1@10": 0.22810986400418753,
+            "map@10": 0.632554603174603,
+            "mrr@10": 0.70831746031746,
+            "ndcg@10": 0.6977161632335017
+        }
+    },
+    "best_variant_by_map": "Weighted-Hybrid-Original",
+    "note": "This evaluation compares the final weighted three-model Hybrid-RRF system before and after Query Refinement. Weighted-Hybrid-Original uses the original query. Weighted-Hybrid-Refined uses spelling correction and preprocessing. Weighted-Hybrid-Expanded uses refined tokens plus manual expansion terms. Original TF-IDF and BM25 ranked lists are read from retrieval_cache. Refined and expanded TF-IDF/BM25 ranked lists are computed directly because the existing cache was built only for original benchmark queries. Embedding results are computed using FAISS. On clean benchmark queries, refinement may not improve offline metrics, but it is useful for noisy real user queries with spelling mistakes.",
+    "created_at": "2026-06-16T14:25:37"
+}

@@ -1,0 +1,216 @@
+{
+    "title": "Dataset Statistics Report",
+    "dataset": {
+        "name": "beir/quora/test",
+        "documents_count": 522931,
+        "queries_count": 10000,
+        "qrels_count": 15675,
+        "processed_documents_count": 522931,
+        "processed_queries_count": 10000
+    },
+    "raw_document_length_statistics": {
+        "count": 522931,
+        "average_tokens": 11.455723604070135,
+        "min_tokens": 1,
+        "min_id": "6553",
+        "max_tokens": 237,
+        "max_id": "34227"
+    },
+    "raw_query_length_statistics": {
+        "count": 10000,
+        "average_tokens": 9.531,
+        "min_tokens": 1,
+        "min_id": "44699",
+        "max_tokens": 43,
+        "max_id": "112776"
+    },
+    "processed_document_length_statistics": {
+        "count": 522931,
+        "average_tokens": 5.647911483541805,
+        "min_tokens": 0,
+        "min_id": "3007",
+        "max_tokens": 105,
+        "max_id": "34227"
+    },
+    "processed_query_length_statistics": {
+        "count": 10000,
+        "average_tokens": 4.6087,
+        "min_tokens": 0,
+        "min_id": "14397",
+        "max_tokens": 21,
+        "max_id": "193818"
+    },
+    "qrels_statistics": {
+        "qrels_count": 15675,
+        "relevant_qrels_count": 15675,
+        "unique_queries_in_qrels": 10000,
+        "unique_documents_in_qrels": 15675,
+        "relevance_distribution": {
+            "1": 15675
+        }
+    },
+    "processed_terms_statistics": {
+        "total_processed_tokens": 2953468,
+        "average_processed_tokens_per_document": 5.647911483541805,
+        "vocabulary_size": 88703,
+        "top_terms_count": 30,
+        "top_terms": [
+            {
+                "rank": 1,
+                "term": "best",
+                "frequency": 39431
+            },
+            {
+                "rank": 2,
+                "term": "get",
+                "frequency": 30585
+            },
+            {
+                "rank": 3,
+                "term": "like",
+                "frequency": 19461
+            },
+            {
+                "rank": 4,
+                "term": "good",
+                "frequency": 19104
+            },
+            {
+                "rank": 5,
+                "term": "use",
+                "frequency": 18846
+            },
+            {
+                "rank": 6,
+                "term": "make",
+                "frequency": 17448
+            },
+            {
+                "rank": 7,
+                "term": "india",
+                "frequency": 17402
+            },
+            {
+                "rank": 8,
+                "term": "people",
+                "frequency": 16003
+            },
+            {
+                "rank": 9,
+                "term": "would",
+                "frequency": 15945
+            },
+            {
+                "rank": 10,
+                "term": "one",
+                "frequency": 13854
+            },
+            {
+                "rank": 11,
+                "term": "way",
+                "frequency": 13275
+            },
+            {
+                "rank": 12,
+                "term": "work",
+                "frequency": 11141
+            },
+            {
+                "rank": 13,
+                "term": "difference",
+                "frequency": 10760
+            },
+            {
+                "rank": 14,
+                "term": "year",
+                "frequency": 10091
+            },
+            {
+                "rank": 15,
+                "term": "time",
+                "frequency": 9953
+            },
+            {
+                "rank": 16,
+                "term": "know",
+                "frequency": 9656
+            },
+            {
+                "rank": 17,
+                "term": "go",
+                "frequency": 9458
+            },
+            {
+                "rank": 18,
+                "term": "much",
+                "frequency": 9223
+            },
+            {
+                "rank": 19,
+                "term": "learn",
+                "frequency": 9211
+            },
+            {
+                "rank": 20,
+                "term": "life",
+                "frequency": 8670
+            },
+            {
+                "rank": 21,
+                "term": "want",
+                "frequency": 8579
+            },
+            {
+                "rank": 22,
+                "term": "find",
+                "frequency": 8235
+            },
+            {
+                "rank": 23,
+                "term": "take",
+                "frequency": 8210
+            },
+            {
+                "rank": 24,
+                "term": "mean",
+                "frequency": 8187
+            },
+            {
+                "rank": 25,
+                "term": "job",
+                "frequency": 8179
+            },
+            {
+                "rank": 26,
+                "term": "many",
+                "frequency": 7960
+            },
+            {
+                "rank": 27,
+                "term": "thing",
+                "frequency": 7910
+            },
+            {
+                "rank": 28,
+                "term": "u",
+                "frequency": 7724
+            },
+            {
+                "rank": 29,
+                "term": "think",
+                "frequency": 7693
+            },
+            {
+                "rank": 30,
+                "term": "whats",
+                "frequency": 7673
+            }
+        ]
+    },
+    "output_files": {
+        "summary_json": "reports\\dataset_statistics\\dataset_statistics_summary.json",
+        "top_terms_csv": "reports\\dataset_statistics\\top_terms_processed_documents.csv",
+        "top_terms_chart": "reports\\dataset_statistics\\top_terms_processed_documents_chart.png"
+    },
+    "created_at": "2026-06-16T14:59:26"
+}

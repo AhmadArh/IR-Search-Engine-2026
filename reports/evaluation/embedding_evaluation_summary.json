@@ -1,0 +1,21 @@
+{
+    "title": "Embedding FAISS Offline Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "model": "Embedding-FAISS",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "faiss_vectors": 522931,
+    "documents_count": 522931,
+    "metrics": {
+        "precision@10": 0.18159999999999943,
+        "recall@10": 0.9040577431328604,
+        "f1@10": 0.2660352358987799,
+        "map@10": 0.763764920005039,
+        "mrr@10": 0.8263587301587303,
+        "ndcg@10": 0.8215982531138936
+    },
+    "note": "Embedding evaluation uses FAISS to retrieve top doc_ids from the full embedding index. Evaluation compares retrieved doc_ids with qrels. Final online display still fetches original raw_text from the documents table by doc_id.",
+    "created_at": "2026-06-16T13:44:12"
+}

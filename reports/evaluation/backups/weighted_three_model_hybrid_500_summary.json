@@ -1,0 +1,54 @@
+{
+    "title": "Weighted Three-Model Hybrid RRF Offline Evaluation",
+    "evaluation_type": "Offline Evaluation",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "cache_top_k": 100,
+    "candidate_pool_size": 100,
+    "rrf_k": 60,
+    "weights": {
+        "tfidf_weight": 0.5,
+        "bm25_weight": 0.7,
+        "embedding_weight": 2.0
+    },
+    "models": {
+        "TF-IDF": {
+            "precision@10": 0.13840000000000027,
+            "recall@10": 0.7455916931371044,
+            "map@10": 0.5891852258125474,
+            "mrr@10": 0.6795031746031746,
+            "ndcg@10": 0.6547871065986539
+        },
+        "BM25": {
+            "precision@10": 0.1424000000000002,
+            "recall@10": 0.7684081315983243,
+            "map@10": 0.6133721900982615,
+            "mrr@10": 0.6947523809523806,
+            "ndcg@10": 0.6772498197128084
+        },
+        "Embedding-FAISS": {
+            "precision@10": 0.18159999999999943,
+            "recall@10": 0.9040577431328604,
+            "map@10": 0.763764920005039,
+            "mrr@10": 0.8263587301587303,
+            "ndcg@10": 0.8215982531138936
+        },
+        "Hybrid-RRF-2": {
+            "precision@10": 0.14380000000000015,
+            "recall@10": 0.7675000901769412,
+            "map@10": 0.6097582133408918,
+            "mrr@10": 0.6992015873015872,
+            "ndcg@10": 0.6760284159696063
+        },
+        "Weighted-Hybrid-RRF-3": {
+            "precision@10": 0.17199999999999954,
+            "recall@10": 0.876615397674741,
+            "map@10": 0.7337189128243885,
+            "mrr@10": 0.8105825396825395,
+            "ndcg@10": 0.7951916633790369
+        }
+    },
+    "note": "Weighted Three-model Hybrid-RRF combines cached TF-IDF ranked doc_ids, cached BM25 ranked doc_ids, and Embedding-FAISS ranked doc_ids using RRF. Weights used: TF-IDF=0.5, BM25=0.7, Embedding=2.0. Evaluation compares retrieved doc_ids with qrels. Final online display still fetches raw_text from the documents table by doc_id.",
+    "created_at": "2026-06-15T21:35:47"
+}

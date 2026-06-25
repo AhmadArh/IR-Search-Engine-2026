@@ -1,0 +1,27 @@
+{
+    "model": "TF-IDF",
+    "vectorizer_exists": true,
+    "matrix_exists": true,
+    "doc_ids_exists": true,
+    "matrix_shape": [
+        522931,
+        40825
+    ],
+    "doc_ids_count": 522931,
+    "vocabulary_size": 40825,
+    "matrix_rows_match_doc_ids": true,
+    "matrix_columns_match_vocabulary": true,
+    "is_valid": true,
+    "sample_doc_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+    ]
+}

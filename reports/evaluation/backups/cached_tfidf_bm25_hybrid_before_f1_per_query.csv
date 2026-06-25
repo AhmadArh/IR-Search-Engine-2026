@@ -1,0 +1,1501 @@
+query_id,query_text,model,relevant_docs_count,retrieved_docs_count,precision@10,recall@10,ap@10,mrr@10,ndcg@10
+46,Which question should I ask on Quora?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+46,Which question should I ask on Quora?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+46,Which question should I ask on Quora?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+187,What causes a nightmare?,TF-IDF,7,10,0.5,0.7142857142857143,0.6619047619047619,1.0,0.7899917627398735
+187,What causes a nightmare?,BM25,7,10,0.4,0.5714285714285714,0.5428571428571428,1.0,0.6920788373899056
+187,What causes a nightmare?,Hybrid-RRF,7,10,0.5,0.7142857142857143,0.673469387755102,1.0,0.7957503936198023
+273,Does it matter whether humans are selfish or evil?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+273,Does it matter whether humans are selfish or evil?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+273,Does it matter whether humans are selfish or evil?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+313,"If I do not monetize YouTube videos & upload copyright content, then are there chances that Google may block my account?",TF-IDF,4,10,0.3,0.75,0.5,1.0,0.6975637657739948
+313,"If I do not monetize YouTube videos & upload copyright content, then are there chances that Google may block my account?",BM25,4,10,0.3,0.75,0.48214285714285715,1.0,0.6886342695939197
+313,"If I do not monetize YouTube videos & upload copyright content, then are there chances that Google may block my account?",Hybrid-RRF,4,10,0.3,0.75,0.5,1.0,0.6975637657739948
+359,Do animals kiss?,TF-IDF,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+359,Do animals kiss?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+359,Do animals kiss?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+493,Who is disrupting Bloomberg?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+493,Who is disrupting Bloomberg?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+493,Who is disrupting Bloomberg?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+589,What do you people think of Mr. Arvind Kejriwal and his AAP?,TF-IDF,4,10,0.0,0.0,0.0,0.0,0.0
+589,What do you people think of Mr. Arvind Kejriwal and his AAP?,BM25,4,10,0.0,0.0,0.0,0.0,0.0
+589,What do you people think of Mr. Arvind Kejriwal and his AAP?,Hybrid-RRF,4,10,0.0,0.0,0.0,0.0,0.0
+607,Do we exist?,TF-IDF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+607,Do we exist?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+607,Do we exist?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+615,What jobs are available with a bachelor’s degree in Homeland Security?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+615,What jobs are available with a bachelor’s degree in Homeland Security?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+615,What jobs are available with a bachelor’s degree in Homeland Security?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+616,Which are the best books to understand calculus?,TF-IDF,2,10,0.1,0.5,0.125,0.25,0.2640681225725909
+616,Which are the best books to understand calculus?,BM25,2,10,0.1,0.5,0.07142857142857142,0.14285714285714285,0.20438239758848611
+616,Which are the best books to understand calculus?,Hybrid-RRF,2,10,0.1,0.5,0.125,0.25,0.2640681225725909
+639,How can I learn about web design?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+639,How can I learn about web design?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+639,How can I learn about web design?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+682,How do earthquake resistant buildings work?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+682,How do earthquake resistant buildings work?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+682,How do earthquake resistant buildings work?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+727,What should I do to be a good Speaker?,TF-IDF,4,10,0.2,0.5,0.5,1.0,0.6366824387328317
+727,What should I do to be a good Speaker?,BM25,4,10,0.4,1.0,0.5416666666666666,0.5,0.7036997876179215
+727,What should I do to be a good Speaker?,Hybrid-RRF,4,10,0.4,1.0,0.69375,1.0,0.8726787744521319
+753,How can I maintain my peace of mind?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+753,How can I maintain my peace of mind?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+753,How can I maintain my peace of mind?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+800,Why do dreams look so real?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+800,Why do dreams look so real?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+800,Why do dreams look so real?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+823,Are there any strong indications that Donald Trump does cocaine?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+823,Are there any strong indications that Donald Trump does cocaine?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+823,Are there any strong indications that Donald Trump does cocaine?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+840,What's your bucket list?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+840,What's your bucket list?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+840,What's your bucket list?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+885,How can I join MIT?,TF-IDF,12,10,0.2,0.16666666666666666,0.13999999999999999,1.0,0.30523488393970116
+885,How can I join MIT?,BM25,12,10,0.3,0.25,0.16607142857142856,1.0,0.36288691033421744
+885,How can I join MIT?,Hybrid-RRF,12,10,0.2,0.16666666666666666,0.15,1.0,0.31488013066763093
+965,Why are police lights red and/or blue?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+965,Why are police lights red and/or blue?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+965,Why are police lights red and/or blue?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1080,Is it necessary to unlock bootloader before rooting Android phones?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1080,Is it necessary to unlock bootloader before rooting Android phones?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1080,Is it necessary to unlock bootloader before rooting Android phones?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1093,How can I hack another WhatsApp account?,TF-IDF,6,10,0.2,0.3333333333333333,0.2222222222222222,1.0,0.4103915680233244
+1093,How can I hack another WhatsApp account?,BM25,6,10,0.2,0.3333333333333333,0.09722222222222221,0.3333333333333333,0.24676163983887406
+1093,How can I hack another WhatsApp account?,Hybrid-RRF,6,10,0.2,0.3333333333333333,0.20370370370370372,1.0,0.3936948167222715
+1106,How much weight will I lose by not eating for a week?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+1106,How much weight will I lose by not eating for a week?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1106,How much weight will I lose by not eating for a week?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1145,What is the difference between sex and masturbation when it comes to pleasure?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1145,What is the difference between sex and masturbation when it comes to pleasure?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1145,What is the difference between sex and masturbation when it comes to pleasure?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1149,How do I start solar energy business?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1149,How do I start solar energy business?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1149,How do I start solar energy business?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1234,What is the reason Pakistan supports terrorism?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1234,What is the reason Pakistan supports terrorism?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1234,What is the reason Pakistan supports terrorism?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1238,"In your opinion, what is the best classical song of all time?",TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+1238,"In your opinion, what is the best classical song of all time?",BM25,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+1238,"In your opinion, what is the best classical song of all time?",Hybrid-RRF,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+1251,How are the conditions inside European Refugee Camps?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1251,How are the conditions inside European Refugee Camps?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1251,How are the conditions inside European Refugee Camps?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1303,Is (male) circumcision required in Islam?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1303,Is (male) circumcision required in Islam?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1303,Is (male) circumcision required in Islam?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1305,Where can I get super high quality photos for any photo booth services in Sydney?,TF-IDF,3,10,0.3,1.0,0.38888888888888884,0.3333333333333333,0.5780136823717549
+1305,Where can I get super high quality photos for any photo booth services in Sydney?,BM25,3,10,0.3,1.0,0.26666666666666666,0.25,0.48580027541592796
+1305,Where can I get super high quality photos for any photo booth services in Sydney?,Hybrid-RRF,3,10,0.3,1.0,0.3222222222222222,0.3333333333333333,0.5374517914100283
+1331,What is fermentation? What are some products of fermentation?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1331,What is fermentation? What are some products of fermentation?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1331,What is fermentation? What are some products of fermentation?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1461,What is most important in life - money or values?,TF-IDF,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+1461,What is most important in life - money or values?,BM25,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+1461,What is most important in life - money or values?,Hybrid-RRF,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+1464,Who is best Indian hacker?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+1464,Who is best Indian hacker?,BM25,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+1464,Who is best Indian hacker?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+1504,How should you start learning programming?,TF-IDF,18,10,0.2,0.1111111111111111,0.07222222222222222,0.5,0.2051166673279436
+1504,How should you start learning programming?,BM25,18,10,0.1,0.05555555555555555,0.1,1.0,0.22009176629808017
+1504,How should you start learning programming?,Hybrid-RRF,18,10,0.2,0.1111111111111111,0.12,1.0,0.28371255449703187
+1566,Is there a big chance that Trump will win the election?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1566,Is there a big chance that Trump will win the election?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1566,Is there a big chance that Trump will win the election?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+1569,How can I meet Suresh Raina?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1569,How can I meet Suresh Raina?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1569,How can I meet Suresh Raina?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1608,How do I know if my online girlfriend truly loves me?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+1608,How do I know if my online girlfriend truly loves me?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+1608,How do I know if my online girlfriend truly loves me?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+1630,Why is the soul immortal?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1630,Why is the soul immortal?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1630,Why is the soul immortal?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1658,Will Google's virtual monopoly in web search ever end? When?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+1658,Will Google's virtual monopoly in web search ever end? When?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+1658,Will Google's virtual monopoly in web search ever end? When?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+1665,Which is the best PMP Certification course provider in Bangalore?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1665,Which is the best PMP Certification course provider in Bangalore?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1665,Which is the best PMP Certification course provider in Bangalore?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1712,How is the job situation in New Zealand for computer science graduates diploma?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1712,How is the job situation in New Zealand for computer science graduates diploma?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1712,How is the job situation in New Zealand for computer science graduates diploma?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1744,What do we need to have the best Halloween?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+1744,What do we need to have the best Halloween?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1744,What do we need to have the best Halloween?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+1826,What is the very first thing you remember in your life?,TF-IDF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+1826,What is the very first thing you remember in your life?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+1826,What is the very first thing you remember in your life?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+1888,What is the reason behind the reactance of a capacitor?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1888,What is the reason behind the reactance of a capacitor?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+1888,What is the reason behind the reactance of a capacitor?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+1895,What is value of 0?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+1895,What is value of 0?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+1895,What is value of 0?,Hybrid-RRF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+1930,How should I be a people person?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1930,How should I be a people person?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+1930,How should I be a people person?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+1993,What is a good song for lyric prank?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+1993,What is a good song for lyric prank?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+1993,What is a good song for lyric prank?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+2021,Do you think of mathematics as art or science?,TF-IDF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+2021,Do you think of mathematics as art or science?,BM25,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+2021,Do you think of mathematics as art or science?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+2096,What are the best things to learn in life?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+2096,What are the best things to learn in life?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+2096,What are the best things to learn in life?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+2101,Can you be a sociopath with more psychopathic traits?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+2101,Can you be a sociopath with more psychopathic traits?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+2101,Can you be a sociopath with more psychopathic traits?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+2267,How can I meet Modi?,TF-IDF,11,10,0.4,0.36363636363636365,0.29166666666666663,1.0,0.49435723575344825
+2267,How can I meet Modi?,BM25,11,10,0.6,0.5454545454545454,0.4774999999999999,1.0,0.6719377023185354
+2267,How can I meet Modi?,Hybrid-RRF,11,10,0.6,0.5454545454545454,0.4213095238095238,1.0,0.6313419460517601
+2276,Why do people belive in god?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+2276,Why do people belive in god?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+2276,Why do people belive in god?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+2309,What is your favourite story by Isaac Asimov?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+2309,What is your favourite story by Isaac Asimov?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+2309,What is your favourite story by Isaac Asimov?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+2410,What are the minimum GPA and GRE requirements of Florida State University?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+2410,What are the minimum GPA and GRE requirements of Florida State University?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+2410,What are the minimum GPA and GRE requirements of Florida State University?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+2563,What are the differences between Chinese and western etiquette?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+2563,What are the differences between Chinese and western etiquette?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+2563,What are the differences between Chinese and western etiquette?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+2644,Why does the Indian education system suck?,TF-IDF,12,10,0.1,0.08333333333333333,0.1,1.0,0.22009176629808017
+2644,Why does the Indian education system suck?,BM25,12,10,0.2,0.16666666666666666,0.12222222222222223,1.0,0.2863459897524692
+2644,Why does the Indian education system suck?,Hybrid-RRF,12,10,0.1,0.08333333333333333,0.1,1.0,0.22009176629808017
+2674,How do I hack anyone's WhatsApp account by my mobile?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+2674,How do I hack anyone's WhatsApp account by my mobile?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+2674,How do I hack anyone's WhatsApp account by my mobile?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+2777,Who invented the middle finger bad gesture?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+2777,Who invented the middle finger bad gesture?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+2777,Who invented the middle finger bad gesture?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+2789,How can you register a Maltipoo at the AKC?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+2789,How can you register a Maltipoo at the AKC?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+2789,How can you register a Maltipoo at the AKC?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3016,How do I buy stocks?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+3016,How do I buy stocks?,BM25,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+3016,How do I buy stocks?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+3070,How do you treat gunshot wounds?,TF-IDF,2,10,0.2,1.0,0.41666666666666663,0.3333333333333333,0.5706417189553201
+3070,How do you treat gunshot wounds?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+3070,How do you treat gunshot wounds?,Hybrid-RRF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+3085,What's the first thing you do after you wake up?,TF-IDF,4,10,0.4,1.0,0.44999999999999996,0.5,0.6492233278282461
+3085,What's the first thing you do after you wake up?,BM25,4,10,0.4,1.0,0.3458333333333333,0.25,0.5495084006042852
+3085,What's the first thing you do after you wake up?,Hybrid-RRF,4,10,0.4,1.0,0.35,0.3333333333333333,0.5646074506121889
+3234,How do I start a plant nursery?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+3234,How do I start a plant nursery?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+3234,How do I start a plant nursery?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+3363,"How much money per month is enough to live as a graduate student in Birmingham, UK?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+3363,"How much money per month is enough to live as a graduate student in Birmingham, UK?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3363,"How much money per month is enough to live as a graduate student in Birmingham, UK?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3390,Why are there so many Muslims in Hindi film industry?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3390,Why are there so many Muslims in Hindi film industry?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3390,Why are there so many Muslims in Hindi film industry?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3474,What would happen if one of the two candidates of the presidential election died on the morning of the election day?,TF-IDF,8,10,0.2,0.25,0.15,1.0,0.32605954121156705
+3474,What would happen if one of the two candidates of the presidential election died on the morning of the election day?,BM25,8,10,0.2,0.25,0.20833333333333331,1.0,0.37941405415148566
+3474,What would happen if one of the two candidates of the presidential election died on the morning of the election day?,Hybrid-RRF,8,10,0.2,0.25,0.16666666666666666,1.0,0.3430427114200248
+3540,What can I do right now to help the people of Aleppo?,TF-IDF,4,10,0.3,0.75,0.5416666666666666,1.0,0.7246262544989281
+3540,What can I do right now to help the people of Aleppo?,BM25,4,10,0.3,0.75,0.48214285714285715,1.0,0.6886342695939197
+3540,What can I do right now to help the people of Aleppo?,Hybrid-RRF,4,10,0.3,0.75,0.5,1.0,0.6975637657739948
+3565,How do I stop feeling insecure?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+3565,How do I stop feeling insecure?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3565,How do I stop feeling insecure?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3573,How often do you drink coffee (-based) drinks?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+3573,How often do you drink coffee (-based) drinks?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3573,How often do you drink coffee (-based) drinks?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3654,"How is EEE in VSSUT, Burla?",TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+3654,"How is EEE in VSSUT, Burla?",BM25,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+3654,"How is EEE in VSSUT, Burla?",Hybrid-RRF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+3764,What is the Syria civil war?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3764,What is the Syria civil war?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3764,What is the Syria civil war?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3766,What is psychology?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+3766,What is psychology?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+3766,What is psychology?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+3770,How are the 6 mother sauces used in cooking?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3770,How are the 6 mother sauces used in cooking?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3770,How are the 6 mother sauces used in cooking?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3789,Should Indian Railways be privatized?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+3789,Should Indian Railways be privatized?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+3789,Should Indian Railways be privatized?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+3803,Is creating satellite blogs and posting SEO-friendly posts considered black-hat SEO technique?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+3803,Is creating satellite blogs and posting SEO-friendly posts considered black-hat SEO technique?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3803,Is creating satellite blogs and posting SEO-friendly posts considered black-hat SEO technique?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3818,How can I speed up my Internet connection?,TF-IDF,2,10,0.2,1.0,0.6666666666666666,1.0,0.8315546295836225
+3818,How can I speed up my Internet connection?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+3818,How can I speed up my Internet connection?,Hybrid-RRF,2,10,0.2,1.0,0.20833333333333331,0.16666666666666666,0.41183384043543503
+3853,What are the best free and legal music download sites?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+3853,What are the best free and legal music download sites?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+3853,What are the best free and legal music download sites?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+3950,Have you ever had sex with a teacher?,TF-IDF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+3950,Have you ever had sex with a teacher?,BM25,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+3950,Have you ever had sex with a teacher?,Hybrid-RRF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+3958,How much does Uber driver earn in India?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+3958,How much does Uber driver earn in India?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+3958,How much does Uber driver earn in India?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+3989,Why do people go for mba after masters in engineering,TF-IDF,4,10,0.2,0.5,0.41666666666666663,1.0,0.5855700749881525
+3989,Why do people go for mba after masters in engineering,BM25,4,10,0.2,0.5,0.41666666666666663,1.0,0.5855700749881525
+3989,Why do people go for mba after masters in engineering,Hybrid-RRF,4,10,0.2,0.5,0.41666666666666663,1.0,0.5855700749881525
+4030,Is it necessary to take a coaching class to prepare for the JEE Advanced?,TF-IDF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+4030,Is it necessary to take a coaching class to prepare for the JEE Advanced?,BM25,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+4030,Is it necessary to take a coaching class to prepare for the JEE Advanced?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+4034,How do I unpop a clogged ear?,TF-IDF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+4034,How do I unpop a clogged ear?,BM25,2,10,0.2,1.0,0.41666666666666663,0.3333333333333333,0.5706417189553201
+4034,How do I unpop a clogged ear?,Hybrid-RRF,2,10,0.2,1.0,0.5,0.5,0.6509209298071326
+4050,Would you rather know when you will die or how you will die?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+4050,Would you rather know when you will die or how you will die?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+4050,Would you rather know when you will die or how you will die?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+4135,Why do some people sweat excessively in their armpits?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4135,Why do some people sweat excessively in their armpits?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4135,Why do some people sweat excessively in their armpits?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4172,How can I make money from my car?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4172,How can I make money from my car?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4172,How can I make money from my car?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4290,What will be repercussion of India's surgical strike to Pakistan?,TF-IDF,4,10,0.2,0.5,0.13333333333333333,0.2,0.29007579773858083
+4290,What will be repercussion of India's surgical strike to Pakistan?,BM25,4,10,0.2,0.5,0.13333333333333333,0.2,0.29007579773858083
+4290,What will be repercussion of India's surgical strike to Pakistan?,Hybrid-RRF,4,10,0.2,0.5,0.13333333333333333,0.2,0.29007579773858083
+4293,What are the best strengths of Indian Army?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4293,What are the best strengths of Indian Army?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4293,What are the best strengths of Indian Army?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4331,Why do some people still think Global warming a myth?,TF-IDF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+4331,Why do some people still think Global warming a myth?,BM25,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+4331,Why do some people still think Global warming a myth?,Hybrid-RRF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+4414,What was it like to meet Richard Feynman?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4414,What was it like to meet Richard Feynman?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4414,What was it like to meet Richard Feynman?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4415,What should I do to make money online in India?,TF-IDF,57,10,0.3,0.05263157894736842,0.12083333333333332,0.3333333333333333,0.2742654694553681
+4415,What should I do to make money online in India?,BM25,57,10,0.3,0.05263157894736842,0.08273809523809524,0.16666666666666666,0.22119341301481266
+4415,What should I do to make money online in India?,Hybrid-RRF,57,10,0.3,0.05263157894736842,0.12083333333333332,0.3333333333333333,0.2742654694553681
+4433,How I can be good at handwriting?,TF-IDF,7,10,0.6,0.8571428571428571,0.5925170068027211,1.0,0.7718801978599351
+4433,How I can be good at handwriting?,BM25,7,10,0.6,0.8571428571428571,0.6726190476190476,1.0,0.8340595580073009
+4433,How I can be good at handwriting?,Hybrid-RRF,7,10,0.6,0.8571428571428571,0.5925170068027211,1.0,0.7718801978599351
+4443,What is the current political scenario in India?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4443,What is the current political scenario in India?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4443,What is the current political scenario in India?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4490,Why do people believe in God and how can they say he/she exists?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+4490,Why do people believe in God and how can they say he/she exists?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+4490,Why do people believe in God and how can they say he/she exists?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+4519,What should I do after completing my bcom?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+4519,What should I do after completing my bcom?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4519,What should I do after completing my bcom?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+4530,Which is the best Teradata online training?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4530,Which is the best Teradata online training?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4530,Which is the best Teradata online training?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4641,What is normalized score in gate exam?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4641,What is normalized score in gate exam?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4641,What is normalized score in gate exam?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4650,What is the worst restaurant experience you ever had?,TF-IDF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+4650,What is the worst restaurant experience you ever had?,BM25,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+4650,What is the worst restaurant experience you ever had?,Hybrid-RRF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+4689,What is the lie you tell most often?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+4689,What is the lie you tell most often?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+4689,What is the lie you tell most often?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+4697,"Which is best 32 inch led tv to buy below 20,000 INR?",TF-IDF,2,10,0.2,1.0,0.225,0.2,0.430624116386567
+4697,"Which is best 32 inch led tv to buy below 20,000 INR?",BM25,2,10,0.2,1.0,0.18253968253968253,0.14285714285714285,0.3889580943680543
+4697,"Which is best 32 inch led tv to buy below 20,000 INR?",Hybrid-RRF,2,10,0.2,1.0,0.24285714285714285,0.2,0.4415801103577823
+4755,How can medical doctors move into biotech or molecular biology?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4755,How can medical doctors move into biotech or molecular biology?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4755,How can medical doctors move into biotech or molecular biology?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4837,What is a weak entity in DBMS? Why is it called weak?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4837,What is a weak entity in DBMS? Why is it called weak?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4837,What is a weak entity in DBMS? Why is it called weak?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4870,How many times should one have sex a day?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+4870,How many times should one have sex a day?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+4870,How many times should one have sex a day?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+4903,Why are so many good quality answers collapsed on Quora?,TF-IDF,19,10,0.3,0.15789473684210525,0.08,0.25,0.22784037450527975
+4903,Why are so many good quality answers collapsed on Quora?,BM25,19,10,0.2,0.10526315789473684,0.05833333333333333,0.3333333333333333,0.17947710508581735
+4903,Why are so many good quality answers collapsed on Quora?,Hybrid-RRF,19,10,0.3,0.15789473684210525,0.08,0.25,0.22784037450527975
+4925,Was the White House entirely built by slaves?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4925,Was the White House entirely built by slaves?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4925,Was the White House entirely built by slaves?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+4929,"What is the definition of ""real programmer""?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+4929,"What is the definition of ""real programmer""?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+4929,"What is the definition of ""real programmer""?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+5066,What are the benefits of a joint family?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+5066,What are the benefits of a joint family?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+5066,What are the benefits of a joint family?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+5097,Where can I get best festival DJ services in Sydney?,TF-IDF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+5097,Where can I get best festival DJ services in Sydney?,BM25,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+5097,Where can I get best festival DJ services in Sydney?,Hybrid-RRF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+5195,Is Hillary Clinton Pro-War?,TF-IDF,7,10,0.0,0.0,0.0,0.0,0.0
+5195,Is Hillary Clinton Pro-War?,BM25,7,10,0.0,0.0,0.0,0.0,0.0
+5195,Is Hillary Clinton Pro-War?,Hybrid-RRF,7,10,0.0,0.0,0.0,0.0,0.0
+5204,How can I crack JEE?,TF-IDF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+5204,How can I crack JEE?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+5204,How can I crack JEE?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+5308,How Green tea is useful for reducing fat?,TF-IDF,19,10,0.2,0.10526315789473684,0.2,1.0,0.3589542101716347
+5308,How Green tea is useful for reducing fat?,BM25,19,10,0.4,0.21052631578947367,0.3083333333333333,1.0,0.5033242827953464
+5308,How Green tea is useful for reducing fat?,Hybrid-RRF,19,10,0.4,0.21052631578947367,0.2733333333333333,1.0,0.48882922182497546
+5339,How can I reverse the effects of masturbation?,TF-IDF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+5339,How can I reverse the effects of masturbation?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+5339,How can I reverse the effects of masturbation?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+5373,What's it like to be married to a pornstar?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+5373,What's it like to be married to a pornstar?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+5373,What's it like to be married to a pornstar?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+5408,How do I prepare IBPS PO exam in one month?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+5408,How do I prepare IBPS PO exam in one month?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+5408,How do I prepare IBPS PO exam in one month?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+5459,What is the reason behind having one small testicle and b=one bigger comparatively?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+5459,What is the reason behind having one small testicle and b=one bigger comparatively?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+5459,What is the reason behind having one small testicle and b=one bigger comparatively?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+5618,Why do people believe in God?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+5618,Why do people believe in God?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+5618,Why do people believe in God?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+5700,What was the poll tax? Why was it unpopular?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+5700,What was the poll tax? Why was it unpopular?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+5700,What was the poll tax? Why was it unpopular?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+5708,Why is there suffering in the world?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+5708,Why is there suffering in the world?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+5708,Why is there suffering in the world?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+5710,How can I improve my drawing skills?,TF-IDF,3,10,0.2,0.6666666666666666,0.17777777777777778,0.2,0.34870224750355494
+5710,How can I improve my drawing skills?,BM25,3,10,0.2,0.6666666666666666,0.5555555555555555,1.0,0.7039180890341347
+5710,How can I improve my drawing skills?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.4444444444444444,1.0,0.6364391809889587
+5968,What is the secrets of indian army?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+5968,What is the secrets of indian army?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+5968,What is the secrets of indian army?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6011,What is an inanimate object?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+6011,What is an inanimate object?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+6011,What is an inanimate object?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6049,What to do when you don't want to do?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+6049,What to do when you don't want to do?,BM25,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+6049,What to do when you don't want to do?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+6085,What supplements can help me build muscle and burn fat?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+6085,What supplements can help me build muscle and burn fat?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+6085,What supplements can help me build muscle and burn fat?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+6105,What is the saddest thing you have ever seen on the internet?,TF-IDF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+6105,What is the saddest thing you have ever seen on the internet?,BM25,2,10,0.1,0.5,0.08333333333333333,0.16666666666666666,0.21840743681816419
+6105,What is the saddest thing you have ever seen on the internet?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+6137,Why is liberal arts education considered to be bad?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+6137,Why is liberal arts education considered to be bad?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+6137,Why is liberal arts education considered to be bad?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6142,Can anyone be an entrepreneur? What does it take?,TF-IDF,3,10,0.2,0.6666666666666666,0.2619047619047619,0.5,0.4525081529734507
+6142,Can anyone be an entrepreneur? What does it take?,BM25,3,10,0.2,0.6666666666666666,0.38888888888888884,0.5,0.5307212739772434
+6142,Can anyone be an entrepreneur? What does it take?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.3333333333333333,0.5,0.49818925746641285
+6273,What will be the effect on share market after the banning of 500 and 1000 notes?,TF-IDF,11,10,0.3,0.2727272727272727,0.24285714285714283,1.0,0.43231813227099475
+6273,What will be the effect on share market after the banning of 500 and 1000 notes?,BM25,11,10,0.3,0.2727272727272727,0.275,1.0,0.4537425745411855
+6273,What will be the effect on share market after the banning of 500 and 1000 notes?,Hybrid-RRF,11,10,0.3,0.2727272727272727,0.26,1.0,0.4440973278132557
+6431,What is the best app for photo and video editing?,TF-IDF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+6431,What is the best app for photo and video editing?,BM25,2,10,0.2,1.0,0.39285714285714285,0.5,0.5912352048230277
+6431,What is the best app for photo and video editing?,Hybrid-RRF,2,10,0.2,1.0,0.39285714285714285,0.5,0.5912352048230277
+6455,Do dating apps and sites really work?,TF-IDF,4,10,0.3,0.75,0.6875,1.0,0.8048099750039491
+6455,Do dating apps and sites really work?,BM25,4,10,0.3,0.75,0.75,1.0,0.8318724637288826
+6455,Do dating apps and sites really work?,Hybrid-RRF,4,10,0.3,0.75,0.6875,1.0,0.8048099750039491
+6469,Who will win IPL 2013?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+6469,Who will win IPL 2013?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+6469,Who will win IPL 2013?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+6484,How do I learn strumming on a guitar?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+6484,How do I learn strumming on a guitar?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+6484,How do I learn strumming on a guitar?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6541,What are some ways to get leaner?,TF-IDF,7,10,0.0,0.0,0.0,0.0,0.0
+6541,What are some ways to get leaner?,BM25,7,10,0.0,0.0,0.0,0.0,0.0
+6541,What are some ways to get leaner?,Hybrid-RRF,7,10,0.0,0.0,0.0,0.0,0.0
+6580,How do GST bill will benefit local people?,TF-IDF,16,10,0.5,0.3125,0.43,1.0,0.6177639991612475
+6580,How do GST bill will benefit local people?,BM25,16,10,0.6,0.375,0.4407142857142857,0.5,0.5806020001118019
+6580,How do GST bill will benefit local people?,Hybrid-RRF,16,10,0.5,0.3125,0.3930952380952381,1.0,0.5834330535576521
+6585,How long did it take you to learn JavaScript?,TF-IDF,7,10,0.2,0.2857142857142857,0.21428571428571427,1.0,0.3932591258696538
+6585,How long did it take you to learn JavaScript?,BM25,7,10,0.2,0.2857142857142857,0.19047619047619047,1.0,0.3727892582642586
+6585,How long did it take you to learn JavaScript?,Hybrid-RRF,7,10,0.2,0.2857142857142857,0.19047619047619047,1.0,0.3727892582642586
+6590,How do you track someone with their cell phone?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+6590,How do you track someone with their cell phone?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+6590,How do you track someone with their cell phone?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6591,What is the best way to outline your novel?,TF-IDF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+6591,What is the best way to outline your novel?,BM25,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+6591,What is the best way to outline your novel?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.42857142857142855,1.0,0.6257049680303419
+6610,Who is the most famous poets?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+6610,Who is the most famous poets?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+6610,Who is the most famous poets?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+6702,Why Tesla is not installing solar panels on cars?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+6702,Why Tesla is not installing solar panels on cars?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+6702,Why Tesla is not installing solar panels on cars?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+6778,How can I increse my weight?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+6778,How can I increse my weight?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+6778,How can I increse my weight?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+6823,Why do electrons repel each other?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+6823,Why do electrons repel each other?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+6823,Why do electrons repel each other?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+6924,What experience has most restored your faith in humanity?,TF-IDF,5,10,0.5,1.0,0.6787301587301586,1.0,0.8550961823035497
+6924,What experience has most restored your faith in humanity?,BM25,5,10,0.5,1.0,0.7644444444444444,1.0,0.9072602453428914
+6924,What experience has most restored your faith in humanity?,Hybrid-RRF,5,10,0.5,1.0,0.6977777777777778,1.0,0.8628540832451719
+6945,Should Presidential candidates be required to release their tax returns?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+6945,Should Presidential candidates be required to release their tax returns?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+6945,Should Presidential candidates be required to release their tax returns?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+7163,Why are books better than television?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+7163,Why are books better than television?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+7163,Why are books better than television?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+7167,What is the best way to increase traffic for a new blog?,TF-IDF,43,10,0.4,0.09302325581395349,0.22063492063492066,1.0,0.43810818083050457
+7167,What is the best way to increase traffic for a new blog?,BM25,43,10,0.3,0.06976744186046512,0.19285714285714287,1.0,0.388244052766991
+7167,What is the best way to increase traffic for a new blog?,Hybrid-RRF,43,10,0.4,0.09302325581395349,0.18285714285714288,0.5,0.3706355185414171
+7212,What makes me smarter than other people?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+7212,What makes me smarter than other people?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+7212,What makes me smarter than other people?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+7422,How do you activate a Verizon phone over the phone?,TF-IDF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+7422,How do you activate a Verizon phone over the phone?,BM25,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+7422,How do you activate a Verizon phone over the phone?,Hybrid-RRF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+7468,What are some interesting things about animals?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+7468,What are some interesting things about animals?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+7468,What are some interesting things about animals?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+7508,What does contributing to open source actually mean?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+7508,What does contributing to open source actually mean?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+7508,What does contributing to open source actually mean?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+7542,How can I prove (A × B) − (C × D) = (A − C) × B ∪ A × (B − D)?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+7542,How can I prove (A × B) − (C × D) = (A − C) × B ∪ A × (B − D)?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+7542,How can I prove (A × B) − (C × D) = (A − C) × B ∪ A × (B − D)?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+7571,Why do we say god bless you when we sneeze?,TF-IDF,9,10,0.7,0.7777777777777778,0.6181216931216932,1.0,0.7920618480878183
+7571,Why do we say god bless you when we sneeze?,BM25,9,10,0.6,0.6666666666666666,0.5403439153439153,1.0,0.7241184471695276
+7571,Why do we say god bless you when we sneeze?,Hybrid-RRF,9,10,0.6,0.6666666666666666,0.5403439153439153,1.0,0.7241184471695276
+7676,How do I get into Harvard?,TF-IDF,4,10,0.2,0.5,0.11309523809523808,0.16666666666666666,0.2691828628414762
+7676,How do I get into Harvard?,BM25,4,10,0.0,0.0,0.0,0.0,0.0
+7676,How do I get into Harvard?,Hybrid-RRF,4,10,0.2,0.5,0.09126984126984126,0.14285714285714285,0.2476427880871277
+7694,Which is the best chess book?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+7694,Which is the best chess book?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+7694,Which is the best chess book?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+7721,How may I contribute to the world of open source?,TF-IDF,9,10,0.6,0.6666666666666666,0.5166666666666666,1.0,0.6963932778704913
+7721,How may I contribute to the world of open source?,BM25,9,10,0.6,0.6666666666666666,0.6203703703703703,1.0,0.7599676921884454
+7721,How may I contribute to the world of open source?,Hybrid-RRF,9,10,0.6,0.6666666666666666,0.5703703703703703,1.0,0.7333729481001815
+7742,How do I reach destination peace?,TF-IDF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+7742,How do I reach destination peace?,BM25,2,10,0.1,0.5,0.08333333333333333,0.16666666666666666,0.21840743681816419
+7742,How do I reach destination peace?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+7771,Leonardo da Vinci: Is Mona Lisa overrated?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+7771,Leonardo da Vinci: Is Mona Lisa overrated?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+7771,Leonardo da Vinci: Is Mona Lisa overrated?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+7859,Can I grow shorter?,TF-IDF,4,10,0.3,0.75,0.65,1.0,0.787702056960637
+7859,Can I grow shorter?,BM25,4,10,0.3,0.75,0.6875,1.0,0.8048099750039491
+7859,Can I grow shorter?,Hybrid-RRF,4,10,0.3,0.75,0.65,1.0,0.787702056960637
+7906,Is the Newton’s third law valid in non-inertial frame? Justify.,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+7906,Is the Newton’s third law valid in non-inertial frame? Justify.,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+7906,Is the Newton’s third law valid in non-inertial frame? Justify.,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+7992,How do you recognise a manipulative person?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+7992,How do you recognise a manipulative person?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+7992,How do you recognise a manipulative person?,Hybrid-RRF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+8026,Which are the best photo editing apps for Android?,TF-IDF,5,10,0.4,0.8,0.5866666666666667,1.0,0.7607566881222602
+8026,Which are the best photo editing apps for Android?,BM25,5,10,0.5,1.0,0.7116666666666667,1.0,0.867749820489524
+8026,Which are the best photo editing apps for Android?,Hybrid-RRF,5,10,0.5,1.0,0.6977777777777778,1.0,0.8628540832451719
+8063,In what sectors is it best to live in Gurgaon (Gurugram)?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8063,In what sectors is it best to live in Gurgaon (Gurugram)?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8063,In what sectors is it best to live in Gurgaon (Gurugram)?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8068,How do you become a military drone pilot?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+8068,How do you become a military drone pilot?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+8068,How do you become a military drone pilot?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+8124,What are legal pets in India?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8124,What are legal pets in India?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8124,What are legal pets in India?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8181,Where can I find experience Painters in Brisbane?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8181,Where can I find experience Painters in Brisbane?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8181,Where can I find experience Painters in Brisbane?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8188,Why is YouTube not working on my iPhone?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8188,Why is YouTube not working on my iPhone?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8188,Why is YouTube not working on my iPhone?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8229,Xiaomi Redmi note 4 release date in India?,TF-IDF,2,10,0.2,1.0,0.6111111111111112,1.0,0.7977228895450266
+8229,Xiaomi Redmi note 4 release date in India?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+8229,Xiaomi Redmi note 4 release date in India?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+8232,What is the scope of automobile engineering in India?,TF-IDF,2,10,0.2,1.0,0.6666666666666666,1.0,0.8315546295836225
+8232,What is the scope of automobile engineering in India?,BM25,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+8232,What is the scope of automobile engineering in India?,Hybrid-RRF,2,10,0.2,1.0,0.7,1.0,0.8503449055347546
+8243,Is mental illness is a choice?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8243,Is mental illness is a choice?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8243,Is mental illness is a choice?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8253,How do I repair a damaged memory card?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8253,How do I repair a damaged memory card?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8253,How do I repair a damaged memory card?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8258,Has anyone's mom ever caught them masturbation?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8258,Has anyone's mom ever caught them masturbation?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8258,Has anyone's mom ever caught them masturbation?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8269,What are the best drama tv show?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8269,What are the best drama tv show?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8269,What are the best drama tv show?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8335,What is the scope for hardware and networking?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+8335,What is the scope for hardware and networking?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8335,What is the scope for hardware and networking?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+8342,How do I overcome depression or low self esteem?,TF-IDF,4,10,0.1,0.25,0.125,0.5,0.24630238874073
+8342,How do I overcome depression or low self esteem?,BM25,4,10,0.1,0.25,0.125,0.5,0.24630238874073
+8342,How do I overcome depression or low self esteem?,Hybrid-RRF,4,10,0.1,0.25,0.125,0.5,0.24630238874073
+8356,What are the features of ARRI Alexa Mini?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8356,What are the features of ARRI Alexa Mini?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8356,What are the features of ARRI Alexa Mini?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8504,What can cause the Google Play store to not open? How are such probelms fixed?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8504,What can cause the Google Play store to not open? How are such probelms fixed?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+8504,What can cause the Google Play store to not open? How are such probelms fixed?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8519,Why isn't Israel in NATO?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8519,Why isn't Israel in NATO?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8519,Why isn't Israel in NATO?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8572,Are you happy now?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+8572,Are you happy now?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+8572,Are you happy now?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+8580,How can I make an Opinion Blog on Quora?,TF-IDF,8,10,0.0,0.0,0.0,0.0,0.0
+8580,How can I make an Opinion Blog on Quora?,BM25,8,10,0.0,0.0,0.0,0.0,0.0
+8580,How can I make an Opinion Blog on Quora?,Hybrid-RRF,8,10,0.0,0.0,0.0,0.0,0.0
+8644,How far is Nostradamus predictions true?,TF-IDF,3,10,0.3,1.0,0.3222222222222222,0.3333333333333333,0.5374517914100283
+8644,How far is Nostradamus predictions true?,BM25,3,10,0.2,0.6666666666666666,0.17777777777777778,0.3333333333333333,0.370291336443826
+8644,How far is Nostradamus predictions true?,Hybrid-RRF,3,10,0.3,1.0,0.30634920634920637,0.3333333333333333,0.5267175784514114
+8724,Why are INTJs and INTPs so popular on Quora?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8724,Why are INTJs and INTPs so popular on Quora?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8724,Why are INTJs and INTPs so popular on Quora?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+8748,I am interested in a fashion designing programme. Which are the best institutes in Pune?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+8748,I am interested in a fashion designing programme. Which are the best institutes in Pune?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+8748,I am interested in a fashion designing programme. Which are the best institutes in Pune?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+8833,If you could relive your teenage years what would you do?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8833,If you could relive your teenage years what would you do?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8833,If you could relive your teenage years what would you do?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8858,What can cause a yellow jelly discharge?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8858,What can cause a yellow jelly discharge?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8858,What can cause a yellow jelly discharge?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8872,What are the safety precautions on handling shotguns proposed by the NRA in the entire U.S. including it’s territories and possessions? 1,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+8872,What are the safety precautions on handling shotguns proposed by the NRA in the entire U.S. including it’s territories and possessions? 1,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+8872,What are the safety precautions on handling shotguns proposed by the NRA in the entire U.S. including it’s territories and possessions? 1,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+8894,What are some lesser known must-listen songs?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+8894,What are some lesser known must-listen songs?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+8894,What are some lesser known must-listen songs?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+8932,Can I patent an app idea?,TF-IDF,2,10,0.2,1.0,0.15555555555555556,0.1111111111111111,0.36181498356361597
+8932,Can I patent an app idea?,BM25,2,10,0.2,1.0,0.19642857142857142,0.14285714285714285,0.39780880120575696
+8932,Can I patent an app idea?,Hybrid-RRF,2,10,0.2,1.0,0.17142857142857143,0.14285714285714285,0.38162168437253385
+8937,Why are so many people unhappy?,TF-IDF,3,10,0.3,1.0,0.7916666666666666,1.0,0.9134015924715543
+8937,Why are so many people unhappy?,BM25,3,10,0.3,1.0,0.8333333333333334,1.0,0.9325210919548239
+8937,Why are so many people unhappy?,Hybrid-RRF,3,10,0.3,1.0,0.7916666666666666,1.0,0.9134015924715543
+8970,How is the PES Bangalore for a B Tech in Civil Engineering?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8970,How is the PES Bangalore for a B Tech in Civil Engineering?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8970,How is the PES Bangalore for a B Tech in Civil Engineering?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8977,What are the best sources to learn programming?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+8977,What are the best sources to learn programming?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+8977,What are the best sources to learn programming?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+8997,Which one is the most embarrassing moment of your lift?,TF-IDF,19,10,0.5,0.2631578947368421,0.29714285714285715,1.0,0.5206178632166882
+8997,Which one is the most embarrassing moment of your lift?,BM25,19,10,0.4,0.21052631578947367,0.22380952380952382,0.5,0.40067051810063
+8997,Which one is the most embarrassing moment of your lift?,Hybrid-RRF,19,10,0.5,0.2631578947368421,0.3393650793650793,1.0,0.5548989126424904
+9012,How were the Pentagon Papers reveal? How did it impact the U.S.?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9012,How were the Pentagon Papers reveal? How did it impact the U.S.?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9012,How were the Pentagon Papers reveal? How did it impact the U.S.?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9064,"What is the difference between any PGPs (PGDM, PGDBM etc.) and an MBA?",TF-IDF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+9064,"What is the difference between any PGPs (PGDM, PGDBM etc.) and an MBA?",BM25,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+9064,"What is the difference between any PGPs (PGDM, PGDBM etc.) and an MBA?",Hybrid-RRF,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+9102,How can I add photos or video on Quora when I want to answer?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9102,How can I add photos or video on Quora when I want to answer?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9102,How can I add photos or video on Quora when I want to answer?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9109,Where do I find audiobooks for free?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9109,Where do I find audiobooks for free?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9109,Where do I find audiobooks for free?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9163,What are some of the best coaching institutes for GMAT in Delhi/NCR?,TF-IDF,11,10,0.5,0.45454545454545453,0.4714285714285714,1.0,0.6371523797895856
+9163,What are some of the best coaching institutes for GMAT in Delhi/NCR?,BM25,11,10,0.5,0.45454545454545453,0.5,1.0,0.6489315753318465
+9163,What are some of the best coaching institutes for GMAT in Delhi/NCR?,Hybrid-RRF,11,10,0.5,0.45454545454545453,0.4833333333333333,1.0,0.642186726668901
+9382,How become a scriptwriter? How explai my story?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9382,How become a scriptwriter? How explai my story?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9382,How become a scriptwriter? How explai my story?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9390,What was the scariest incident of your life?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+9390,What was the scariest incident of your life?,BM25,2,10,0.1,0.5,0.1,0.2,0.23719771276929622
+9390,What was the scariest incident of your life?,Hybrid-RRF,2,10,0.1,0.5,0.07142857142857142,0.14285714285714285,0.20438239758848611
+9405,How can I lose 20 pounds in 3 weeks without feeling inconvenienced or jeopardizing my health?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+9405,How can I lose 20 pounds in 3 weeks without feeling inconvenienced or jeopardizing my health?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+9405,How can I lose 20 pounds in 3 weeks without feeling inconvenienced or jeopardizing my health?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+9434,Is Israel funding ISIS?,TF-IDF,2,10,0.1,0.5,0.1,0.2,0.23719771276929622
+9434,Is Israel funding ISIS?,BM25,2,10,0.2,1.0,0.30952380952380953,0.3333333333333333,0.5109559939712153
+9434,Is Israel funding ISIS?,Hybrid-RRF,2,10,0.2,1.0,0.225,0.25,0.44130740935663865
+9532,What are the best songs to listen to while running/working out?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+9532,What are the best songs to listen to while running/working out?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+9532,What are the best songs to listen to while running/working out?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+9533,How can I make people want to be with me?,TF-IDF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+9533,How can I make people want to be with me?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+9533,How can I make people want to be with me?,Hybrid-RRF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+9555,Will an MS from NUS in electrical engineering provide good job opportunities in India?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+9555,Will an MS from NUS in electrical engineering provide good job opportunities in India?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+9555,Will an MS from NUS in electrical engineering provide good job opportunities in India?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+9567,How does teenage pregnancy affect education and society?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+9567,How does teenage pregnancy affect education and society?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+9567,How does teenage pregnancy affect education and society?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+9569,Is career launcher's study materials good for CLAT?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9569,Is career launcher's study materials good for CLAT?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9569,Is career launcher's study materials good for CLAT?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9622,What are the best hacks that we can use it in our daily life?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+9622,What are the best hacks that we can use it in our daily life?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+9622,What are the best hacks that we can use it in our daily life?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+9674,How do I remove light scratches from car?,TF-IDF,3,10,0.3,1.0,0.8666666666666667,1.0,0.9469024295259745
+9674,How do I remove light scratches from car?,BM25,3,10,0.3,1.0,0.6666666666666666,1.0,0.8385465274895063
+9674,How do I remove light scratches from car?,Hybrid-RRF,3,10,0.3,1.0,0.8666666666666667,1.0,0.9469024295259745
+9701,Is black hole a gateway to another universe with different laws of physics?,TF-IDF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+9701,Is black hole a gateway to another universe with different laws of physics?,BM25,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+9701,Is black hole a gateway to another universe with different laws of physics?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+9722,How can I promote my business in Twitter?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9722,How can I promote my business in Twitter?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9722,How can I promote my business in Twitter?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+9759,What are main parts of the circulatory system and their functions?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+9759,What are main parts of the circulatory system and their functions?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+9759,What are main parts of the circulatory system and their functions?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+9776,What is the recruitment process of Accenture?,TF-IDF,5,10,0.3,0.6,0.4533333333333333,1.0,0.639945385422766
+9776,What is the recruitment process of Accenture?,BM25,5,10,0.3,0.6,0.30444444444444446,1.0,0.5392968862278849
+9776,What is the recruitment process of Accenture?,Hybrid-RRF,5,10,0.3,0.6,0.4,1.0,0.6060398578158167
+9891,What is it like being an animator?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+9891,What is it like being an animator?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+9891,What is it like being an animator?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10018,What are the best Wordpress SEO plugins?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10018,What are the best Wordpress SEO plugins?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10018,What are the best Wordpress SEO plugins?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10148,"Is it possible to escape the friend zone? If so, how?",TF-IDF,5,10,0.4,0.8,0.5866666666666667,1.0,0.7607566881222602
+10148,"Is it possible to escape the friend zone? If so, how?",BM25,5,10,0.3,0.6,0.419047619047619,1.0,0.6217937096682962
+10148,"Is it possible to escape the friend zone? If so, how?",Hybrid-RRF,5,10,0.4,0.8,0.52,1.0,0.7234267649959281
+10332,Why don't people worship Bramha?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10332,Why don't people worship Bramha?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10332,Why don't people worship Bramha?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10373,Is REC (Rural Electrification Corporation) a good stock to invest in at the current market price of 135-138?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10373,Is REC (Rural Electrification Corporation) a good stock to invest in at the current market price of 135-138?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10373,Is REC (Rural Electrification Corporation) a good stock to invest in at the current market price of 135-138?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10387,What are the things that the people around you do that annoy you the most?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10387,What are the things that the people around you do that annoy you the most?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10387,What are the things that the people around you do that annoy you the most?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10573,How do I avoid sleep so much?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+10573,How do I avoid sleep so much?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+10573,How do I avoid sleep so much?,Hybrid-RRF,2,10,0.2,1.0,0.7,1.0,0.8503449055347546
+10604,How can I increase traffic on blogspot blogger?,TF-IDF,5,10,0.5,1.0,0.9428571428571428,1.0,0.9818483242455303
+10604,How can I increase traffic on blogspot blogger?,BM25,5,10,0.5,1.0,1.0,1.0,1.0
+10604,How can I increase traffic on blogspot blogger?,Hybrid-RRF,5,10,0.5,1.0,0.9666666666666666,1.0,0.9896062251871525
+10674,How can one earn money online without investment?,TF-IDF,8,10,0.4,0.5,0.221875,0.5,0.4214369467490104
+10674,How can one earn money online without investment?,BM25,8,10,0.3,0.375,0.15,0.5,0.3305575102039667
+10674,How can one earn money online without investment?,Hybrid-RRF,8,10,0.4,0.5,0.20104166666666667,0.5,0.40260046278362216
+10711,What are the best companies to work for and why?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+10711,What are the best companies to work for and why?,BM25,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+10711,What are the best companies to work for and why?,Hybrid-RRF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+10737,What are some unknown or underrated spots in Istanbul that one must visit?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+10737,What are some unknown or underrated spots in Istanbul that one must visit?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+10737,What are some unknown or underrated spots in Istanbul that one must visit?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+10768,"Some people say the world will become homogeneous racially, is this true?",TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+10768,"Some people say the world will become homogeneous racially, is this true?",BM25,1,10,0.0,0.0,0.0,0.0,0.0
+10768,"Some people say the world will become homogeneous racially, is this true?",Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+10792,Which one is better Nikon D5500 or Canon 70D?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+10792,Which one is better Nikon D5500 or Canon 70D?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+10792,Which one is better Nikon D5500 or Canon 70D?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+10927,"What does a good answer on Quora look like? What does it mean to ""be helpful""?",TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+10927,"What does a good answer on Quora look like? What does it mean to ""be helpful""?",BM25,2,10,0.0,0.0,0.0,0.0,0.0
+10927,"What does a good answer on Quora look like? What does it mean to ""be helpful""?",Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+10939,What is the greatest theft of wealth in history?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10939,What is the greatest theft of wealth in history?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10939,What is the greatest theft of wealth in history?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+10991,Should a TV series on the Shiva Trilogy be made?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+10991,Should a TV series on the Shiva Trilogy be made?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+10991,Should a TV series on the Shiva Trilogy be made?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+11002,How do I raise funds?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+11002,How do I raise funds?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11002,How do I raise funds?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11074,"Which country is better for an MS in computer science, the USA or Canada?",TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+11074,"Which country is better for an MS in computer science, the USA or Canada?",BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+11074,"Which country is better for an MS in computer science, the USA or Canada?",Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+11093,How can Activia yogurt aid with weight loss?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+11093,How can Activia yogurt aid with weight loss?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+11093,How can Activia yogurt aid with weight loss?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+11110,Where is the best LG refrigerator repair center in Hyderabad?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+11110,Where is the best LG refrigerator repair center in Hyderabad?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+11110,Where is the best LG refrigerator repair center in Hyderabad?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+11171,What is mining engineering?,TF-IDF,2,10,0.2,1.0,0.41666666666666663,0.3333333333333333,0.5706417189553201
+11171,What is mining engineering?,BM25,2,10,0.2,1.0,0.18253968253968253,0.14285714285714285,0.3889580943680543
+11171,What is mining engineering?,Hybrid-RRF,2,10,0.2,1.0,0.3333333333333333,0.3333333333333333,0.5249810332008933
+11231,What happens if we submit a fake marriage certificate to multinational company?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+11231,What happens if we submit a fake marriage certificate to multinational company?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+11231,What happens if we submit a fake marriage certificate to multinational company?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+11236,"Can the level of economic development represent the level of civilization? Assuming your answer is no, explain why?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+11236,"Can the level of economic development represent the level of civilization? Assuming your answer is no, explain why?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+11236,"Can the level of economic development represent the level of civilization? Assuming your answer is no, explain why?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+11269,Where can I buy special flavor cupcake at Gold Coast?,TF-IDF,16,10,0.8,0.5,0.7532142857142856,1.0,0.8553475075669357
+11269,Where can I buy special flavor cupcake at Gold Coast?,BM25,16,10,0.8,0.5,0.716111111111111,1.0,0.841492960259019
+11269,Where can I buy special flavor cupcake at Gold Coast?,Hybrid-RRF,16,10,0.9,0.5625,0.8354365079365079,1.0,0.914856882358379
+11522,How helpful is Pseudoephedrine when you have a runny nose?,TF-IDF,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+11522,How helpful is Pseudoephedrine when you have a runny nose?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+11522,How helpful is Pseudoephedrine when you have a runny nose?,Hybrid-RRF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+11667,How do we make friends?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+11667,How do we make friends?,BM25,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+11667,How do we make friends?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11848,Is infinity a number?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11848,Is infinity a number?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11848,Is infinity a number?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+11907,How expensive is to travel to Japan?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+11907,How expensive is to travel to Japan?,BM25,2,10,0.1,0.5,0.0625,0.125,0.19342640361727081
+11907,How expensive is to travel to Japan?,Hybrid-RRF,2,10,0.1,0.5,0.0625,0.125,0.19342640361727081
+11993,Who are the best hackers in the world?,TF-IDF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+11993,Who are the best hackers in the world?,BM25,3,10,0.3,1.0,0.8666666666666667,1.0,0.9469024295259745
+11993,Who are the best hackers in the world?,Hybrid-RRF,3,10,0.3,1.0,0.7666666666666666,1.0,0.9010126104210695
+12057,How do I tackle physics in NEET or AIIMS?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12057,How do I tackle physics in NEET or AIIMS?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12057,How do I tackle physics in NEET or AIIMS?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12151,Is a double major in math and economics worth it?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12151,Is a double major in math and economics worth it?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12151,Is a double major in math and economics worth it?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12186,What is the most beautiful goal scored in football history?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+12186,What is the most beautiful goal scored in football history?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+12186,What is the most beautiful goal scored in football history?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+12285,How do I lace open laced shoes?,TF-IDF,3,10,0.1,0.3333333333333333,0.16666666666666666,0.5,0.2960819109658652
+12285,How do I lace open laced shoes?,BM25,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+12285,How do I lace open laced shoes?,Hybrid-RRF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+12297,Who names the cyclones and how it's done?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12297,Who names the cyclones and how it's done?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12297,Who names the cyclones and how it's done?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12301,What would happen if America or the UK disbanded all police forces?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+12301,What would happen if America or the UK disbanded all police forces?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+12301,What would happen if America or the UK disbanded all police forces?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+12321,Is the demand to Shut Down JNU justified?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12321,Is the demand to Shut Down JNU justified?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12321,Is the demand to Shut Down JNU justified?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12371,When does Aurora Borealis occur? What causes it?,TF-IDF,3,10,0.3,1.0,0.7000000000000001,1.0,0.8529278650606567
+12371,When does Aurora Borealis occur? What causes it?,BM25,3,10,0.3,1.0,0.7000000000000001,1.0,0.8529278650606567
+12371,When does Aurora Borealis occur? What causes it?,Hybrid-RRF,3,10,0.3,1.0,0.7000000000000001,1.0,0.8529278650606567
+12466,With a long enough exposure will all cameras have the same quality?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12466,With a long enough exposure will all cameras have the same quality?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12466,With a long enough exposure will all cameras have the same quality?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12488,I am a gay Muslim. What should I do?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+12488,I am a gay Muslim. What should I do?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+12488,I am a gay Muslim. What should I do?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+12613,Is it illegal to sell oregano saying that it is weed?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12613,Is it illegal to sell oregano saying that it is weed?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12613,Is it illegal to sell oregano saying that it is weed?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12620,Will mankind ever travel back and forth through time?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+12620,Will mankind ever travel back and forth through time?,BM25,2,10,0.1,0.5,0.05,0.1,0.17723928678404774
+12620,Will mankind ever travel back and forth through time?,Hybrid-RRF,2,10,0.1,0.5,0.05,0.1,0.17723928678404774
+12734,Is Clinton likely to win the election?,TF-IDF,8,10,0.0,0.0,0.0,0.0,0.0
+12734,Is Clinton likely to win the election?,BM25,8,10,0.0,0.0,0.0,0.0,0.0
+12734,Is Clinton likely to win the election?,Hybrid-RRF,8,10,0.1,0.125,0.0125,0.1,0.07311683844390994
+12775,What are the tips and best books for preparing NTSE?,TF-IDF,8,10,0.5,0.625,0.5476190476190476,1.0,0.7134173741846356
+12775,What are the tips and best books for preparing NTSE?,BM25,8,10,0.5,0.625,0.5642857142857143,1.0,0.7211689601674283
+12775,What are the tips and best books for preparing NTSE?,Hybrid-RRF,8,10,0.5,0.625,0.5476190476190476,1.0,0.7134173741846356
+12814,What are good and credible immigration consultants in Bangalore?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+12814,What are good and credible immigration consultants in Bangalore?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+12814,What are good and credible immigration consultants in Bangalore?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+12825,"If I block a person on WhatsApp and if the person happens to be in WhatsApp groups of which I am also a part of, will I still be able to see his/her messages in the group?",TF-IDF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+12825,"If I block a person on WhatsApp and if the person happens to be in WhatsApp groups of which I am also a part of, will I still be able to see his/her messages in the group?",BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+12825,"If I block a person on WhatsApp and if the person happens to be in WhatsApp groups of which I am also a part of, will I still be able to see his/her messages in the group?",Hybrid-RRF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+12865,What is your favorite pet? Why?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12865,What is your favorite pet? Why?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12865,What is your favorite pet? Why?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12911,What are some of the things you dislike about American brands and products?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12911,What are some of the things you dislike about American brands and products?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12911,What are some of the things you dislike about American brands and products?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12926,Should develop countries help poor countries?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+12926,Should develop countries help poor countries?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12926,Should develop countries help poor countries?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12937,Why did he chose me to have sex with?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+12937,Why did he chose me to have sex with?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+12937,Why did he chose me to have sex with?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+12975,If a nuclear war happens between India and Pakistan. Will Russia support India or it will act as a neutral state?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+12975,If a nuclear war happens between India and Pakistan. Will Russia support India or it will act as a neutral state?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12975,If a nuclear war happens between India and Pakistan. Will Russia support India or it will act as a neutral state?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12989,How can I find cheap discount coupon online?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+12989,How can I find cheap discount coupon online?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+12989,How can I find cheap discount coupon online?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+12994,How do I teach myself?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+12994,How do I teach myself?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+12994,How do I teach myself?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+13008,How do I develop discipline?,TF-IDF,2,10,0.2,1.0,0.17142857142857143,0.14285714285714285,0.38162168437253385
+13008,How do I develop discipline?,BM25,2,10,0.1,0.5,0.0625,0.125,0.19342640361727081
+13008,How do I develop discipline?,Hybrid-RRF,2,10,0.1,0.5,0.07142857142857142,0.14285714285714285,0.20438239758848611
+13023,How is it like to have sex with a stranger?,TF-IDF,3,10,0.3,1.0,0.5873015873015873,1.0,0.7928654229965442
+13023,How is it like to have sex with a stranger?,BM25,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+13023,How is it like to have sex with a stranger?,Hybrid-RRF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+13060,Why do I yawn when I was bored?,TF-IDF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+13060,Why do I yawn when I was bored?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+13060,Why do I yawn when I was bored?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+13090,What does the nuclear membrane do?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13090,What does the nuclear membrane do?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13090,What does the nuclear membrane do?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13153,How 'real' is a show like Made in Chelsea?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+13153,How 'real' is a show like Made in Chelsea?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+13153,How 'real' is a show like Made in Chelsea?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+13179,What is the multiverse? Which are some of the most convincing theories given in support of its existence?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+13179,What is the multiverse? Which are some of the most convincing theories given in support of its existence?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+13179,What is the multiverse? Which are some of the most convincing theories given in support of its existence?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+13223,How do I improve on my math skills?,TF-IDF,5,10,0.2,0.4,0.24,1.0,0.4371994911049732
+13223,How do I improve on my math skills?,BM25,5,10,0.2,0.4,0.24,1.0,0.4371994911049732
+13223,How do I improve on my math skills?,Hybrid-RRF,5,10,0.2,0.4,0.24,1.0,0.4371994911049732
+13297,How should I start with the basics of web penetration testing?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+13297,How should I start with the basics of web penetration testing?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+13297,How should I start with the basics of web penetration testing?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+13300,Does green tea boost your metabolism?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13300,Does green tea boost your metabolism?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13300,Does green tea boost your metabolism?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13327,How can I be a better person in life?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+13327,How can I be a better person in life?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+13327,How can I be a better person in life?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+13384,What happens to the soul after death by suicide?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13384,What happens to the soul after death by suicide?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13384,What happens to the soul after death by suicide?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13445,Is planet 9 real or a hype/joke like Nibiru?,TF-IDF,2,10,0.1,0.5,0.125,0.25,0.2640681225725909
+13445,Is planet 9 real or a hype/joke like Nibiru?,BM25,2,10,0.2,1.0,0.29166666666666663,0.3333333333333333,0.5
+13445,Is planet 9 real or a hype/joke like Nibiru?,Hybrid-RRF,2,10,0.1,0.5,0.125,0.25,0.2640681225725909
+13513,Is there any extraterrestrial intelligent life?,TF-IDF,4,10,0.3,0.75,0.6875,1.0,0.8048099750039491
+13513,Is there any extraterrestrial intelligent life?,BM25,4,10,0.4,1.0,0.7470238095238095,1.0,0.8838242945899706
+13513,Is there any extraterrestrial intelligent life?,Hybrid-RRF,4,10,0.4,1.0,0.7095238095238094,1.0,0.8667163765466583
+13605,How did you become passionate about studying what you're passionate about studying?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+13605,How did you become passionate about studying what you're passionate about studying?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+13605,How did you become passionate about studying what you're passionate about studying?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+13641,What is the difference between training and fighting gloves?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13641,What is the difference between training and fighting gloves?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13641,What is the difference between training and fighting gloves?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13653,How can I make my hair grow faster in a month?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+13653,How can I make my hair grow faster in a month?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+13653,How can I make my hair grow faster in a month?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+13800,How can I succeed in medical school?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+13800,How can I succeed in medical school?,BM25,3,10,0.1,0.3333333333333333,0.08333333333333333,0.25,0.20210734650054757
+13800,How can I succeed in medical school?,Hybrid-RRF,3,10,0.1,0.3333333333333333,0.05555555555555555,0.16666666666666666,0.16716045496620227
+13918,What should I do in my resume to get interviews in the field of data analytics?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13918,What should I do in my resume to get interviews in the field of data analytics?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13918,What should I do in my resume to get interviews in the field of data analytics?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13926,At what age did you start masturbating?,TF-IDF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+13926,At what age did you start masturbating?,BM25,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+13926,At what age did you start masturbating?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+13942,Harvard College Courses: What is general shopping advice for German classes?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+13942,Harvard College Courses: What is general shopping advice for German classes?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+13942,Harvard College Courses: What is general shopping advice for German classes?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+13946,How can I copy music from iTunes to my computer?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+13946,How can I copy music from iTunes to my computer?,BM25,2,10,0.2,1.0,0.5833333333333333,0.5,0.6934264036172708
+13946,How can I copy music from iTunes to my computer?,Hybrid-RRF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+13949,Why are hematomas caused when drawing blood?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13949,Why are hematomas caused when drawing blood?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13949,Why are hematomas caused when drawing blood?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+13984,Is smoking unfiltered cigarettes significantly worse for your health than smoking filtered cigarettes?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+13984,Is smoking unfiltered cigarettes significantly worse for your health than smoking filtered cigarettes?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+13984,Is smoking unfiltered cigarettes significantly worse for your health than smoking filtered cigarettes?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14005,What are some mind-blowing vehicles tools that exist that most people don't know about?,TF-IDF,7,10,0.1,0.14285714285714285,0.03571428571428571,0.25,0.11838279295536291
+14005,What are some mind-blowing vehicles tools that exist that most people don't know about?,BM25,7,10,0.2,0.2857142857142857,0.10317460317460317,0.5,0.25617367829355947
+14005,What are some mind-blowing vehicles tools that exist that most people don't know about?,Hybrid-RRF,7,10,0.2,0.2857142857142857,0.09285714285714286,0.25,0.22471947398559278
+14035,What is an easy way to learn Adobe Lightroom?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14035,What is an easy way to learn Adobe Lightroom?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14035,What is an easy way to learn Adobe Lightroom?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14073,How can there be negative decibels?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14073,How can there be negative decibels?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14073,How can there be negative decibels?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14081,How does an app works?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14081,How does an app works?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14081,How does an app works?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14092,What is cavity?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14092,What is cavity?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14092,What is cavity?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14095,What are examples of good manners?,TF-IDF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+14095,What are examples of good manners?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+14095,What are examples of good manners?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+14104,Who are the Quorans on Wattpad?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14104,Who are the Quorans on Wattpad?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14104,Who are the Quorans on Wattpad?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14282,Who are some of the most influential people that have ever lived?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14282,Who are some of the most influential people that have ever lived?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14282,Who are some of the most influential people that have ever lived?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14294,What is e (exponential)?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14294,What is e (exponential)?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14294,What is e (exponential)?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14335,How can I assess potential market for a product?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14335,How can I assess potential market for a product?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14335,How can I assess potential market for a product?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14360,How do you determine whether an email was opened by a recipient?,TF-IDF,9,10,0.2,0.2222222222222222,0.2222222222222222,1.0,0.38334277998463445
+14360,How do you determine whether an email was opened by a recipient?,BM25,9,10,0.2,0.2222222222222222,0.2222222222222222,1.0,0.38334277998463445
+14360,How do you determine whether an email was opened by a recipient?,Hybrid-RRF,9,10,0.2,0.2222222222222222,0.2222222222222222,1.0,0.38334277998463445
+14369,Who is the next Michael Jackson?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+14369,Who is the next Michael Jackson?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+14369,Who is the next Michael Jackson?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+14397,What is 9 + 10?,TF-IDF,2,0,0.0,0.0,0.0,0.0,0.0
+14397,What is 9 + 10?,BM25,2,0,0.0,0.0,0.0,0.0,0.0
+14397,What is 9 + 10?,Hybrid-RRF,2,0,0.0,0.0,0.0,0.0,0.0
+14401,Which server-side scripting language should we use in web development today?,TF-IDF,6,10,0.3,0.5,0.40277777777777773,1.0,0.5842273861585908
+14401,Which server-side scripting language should we use in web development today?,BM25,6,10,0.3,0.5,0.40277777777777773,1.0,0.5842273861585908
+14401,Which server-side scripting language should we use in web development today?,Hybrid-RRF,6,10,0.3,0.5,0.40277777777777773,1.0,0.5842273861585908
+14420,Will North Korea collapse?,TF-IDF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+14420,Will North Korea collapse?,BM25,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+14420,Will North Korea collapse?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+14448,Which state in India can boast of having the most beautiful women?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+14448,Which state in India can boast of having the most beautiful women?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14448,Which state in India can boast of having the most beautiful women?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14466,"When wild humans are found in the wild, why are people using the word ""rescue"" from their animal famillies when they're actually kidnapping him/her?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14466,"When wild humans are found in the wild, why are people using the word ""rescue"" from their animal famillies when they're actually kidnapping him/her?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14466,"When wild humans are found in the wild, why are people using the word ""rescue"" from their animal famillies when they're actually kidnapping him/her?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14468,What is your review of Tim Cook (Apple CEO)?,TF-IDF,2,10,0.2,1.0,0.41666666666666663,0.3333333333333333,0.5706417189553201
+14468,What is your review of Tim Cook (Apple CEO)?,BM25,2,10,0.2,1.0,0.26666666666666666,0.2,0.45560514958746035
+14468,What is your review of Tim Cook (Apple CEO)?,Hybrid-RRF,2,10,0.2,1.0,0.3333333333333333,0.3333333333333333,0.5249810332008933
+14514,Who is your favorite movie director and why?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+14514,Who is your favorite movie director and why?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+14514,Who is your favorite movie director and why?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+14544,Can we kill herpes virus once it is out of nerves cell?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14544,Can we kill herpes virus once it is out of nerves cell?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14544,Can we kill herpes virus once it is out of nerves cell?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14564,Why do we commemorate Remembrance Day?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14564,Why do we commemorate Remembrance Day?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+14564,Why do we commemorate Remembrance Day?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14648,How do I convince my girlfriend to have sex?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+14648,How do I convince my girlfriend to have sex?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+14648,How do I convince my girlfriend to have sex?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+14694,Why work is scalar quantity when both displacement and force are vector quantities?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+14694,Why work is scalar quantity when both displacement and force are vector quantities?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+14694,Why work is scalar quantity when both displacement and force are vector quantities?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+14755,How often is it good to masturbate?,TF-IDF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+14755,How often is it good to masturbate?,BM25,2,10,0.2,1.0,0.5,0.5,0.6509209298071326
+14755,How often is it good to masturbate?,Hybrid-RRF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+14758,What is the best way to study for the PMP in one month?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+14758,What is the best way to study for the PMP in one month?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+14758,What is the best way to study for the PMP in one month?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+14776,How much average answers a question get on Quora?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+14776,How much average answers a question get on Quora?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+14776,How much average answers a question get on Quora?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+14791,Why is Manaphy annoying in Pokemon Ranger and The Temple of The Sea?,TF-IDF,7,10,0.5,0.7142857142857143,0.7142857142857143,1.0,0.8104616303452685
+14791,Why is Manaphy annoying in Pokemon Ranger and The Temple of The Sea?,BM25,7,10,0.5,0.7142857142857143,0.7142857142857143,1.0,0.8104616303452685
+14791,Why is Manaphy annoying in Pokemon Ranger and The Temple of The Sea?,Hybrid-RRF,7,10,0.5,0.7142857142857143,0.7142857142857143,1.0,0.8104616303452685
+14821,What is a test plan?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+14821,What is a test plan?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+14821,What is a test plan?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+14900,Why do people commit suicide?,TF-IDF,8,10,0.4,0.5,0.40625,1.0,0.6012628110727576
+14900,Why do people commit suicide?,BM25,8,10,0.4,0.5,0.3020833333333333,0.5,0.474791459688929
+14900,Why do people commit suicide?,Hybrid-RRF,8,10,0.4,0.5,0.3520833333333333,1.0,0.5614673852131515
+14915,What is a good introductory computer science book?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+14915,What is a good introductory computer science book?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+14915,What is a good introductory computer science book?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+14959,How do fridges and freezers differ?,TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+14959,How do fridges and freezers differ?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+14959,How do fridges and freezers differ?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+15038,What would happen if the Google database was hacked?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15038,What would happen if the Google database was hacked?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15038,What would happen if the Google database was hacked?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15067,If a person was born blind how would they know their sexual orientation?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15067,If a person was born blind how would they know their sexual orientation?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15067,If a person was born blind how would they know their sexual orientation?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15206,What are the best cruises for young adults?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+15206,What are the best cruises for young adults?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+15206,What are the best cruises for young adults?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+15265,Why is 0! equal to 1?,TF-IDF,7,10,0.1,0.14285714285714285,0.02040816326530612,0.14285714285714285,0.09162544430476362
+15265,Why is 0! equal to 1?,BM25,7,10,0.0,0.0,0.0,0.0,0.0
+15265,Why is 0! equal to 1?,Hybrid-RRF,7,10,0.1,0.14285714285714285,0.014285714285714287,0.1,0.07945707943276742
+15277,What is the best way to make new friends in college?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+15277,What is the best way to make new friends in college?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+15277,What is the best way to make new friends in college?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+15278,Should I buy a new iPhone or wait for the new one?,TF-IDF,7,10,0.3,0.42857142857142855,0.2738095238095238,0.5,0.4292486164007478
+15278,Should I buy a new iPhone or wait for the new one?,BM25,7,10,0.4,0.5714285714285714,0.26190476190476186,0.3333333333333333,0.4416147198755056
+15278,Should I buy a new iPhone or wait for the new one?,Hybrid-RRF,7,10,0.4,0.5714285714285714,0.2857142857142857,0.5,0.4776042104065996
+15319,What is the funniest thing anyone has ever said to you?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15319,What is the funniest thing anyone has ever said to you?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15319,What is the funniest thing anyone has ever said to you?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15333,Does life get better as you age?,TF-IDF,4,10,0.1,0.25,0.125,0.5,0.24630238874073
+15333,Does life get better as you age?,BM25,4,10,0.3,0.75,0.18055555555555555,0.2,0.38138086433316765
+15333,Does life get better as you age?,Hybrid-RRF,4,10,0.2,0.5,0.13392857142857142,0.25,0.298254219601818
+15440,Why don't we have cars that run on water?,TF-IDF,7,10,0.6,0.8571428571428571,0.8214285714285714,1.0,0.8971754588393882
+15440,Why don't we have cars that run on water?,BM25,7,10,0.6,0.8571428571428571,0.8571428571428571,1.0,0.9083745556952364
+15440,Why don't we have cars that run on water?,Hybrid-RRF,7,10,0.6,0.8571428571428571,0.836734693877551,1.0,0.9020870746500321
+15445,What should I do for my 16th birthday as a male?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15445,What should I do for my 16th birthday as a male?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15445,What should I do for my 16th birthday as a male?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15470,How do I make a resume?,TF-IDF,5,10,0.2,0.4,0.4,1.0,0.5531464700081437
+15470,How do I make a resume?,BM25,5,10,0.2,0.4,0.3333333333333333,1.0,0.5087403079104241
+15470,How do I make a resume?,Hybrid-RRF,5,10,0.2,0.4,0.4,1.0,0.5531464700081437
+15502,Is the dark web safe to browse?,TF-IDF,4,10,0.3,0.75,0.75,1.0,0.8318724637288826
+15502,Is the dark web safe to browse?,BM25,4,10,0.4,1.0,0.9166666666666666,1.0,0.9709286432396583
+15502,Is the dark web safe to browse?,Hybrid-RRF,4,10,0.4,1.0,0.85,1.0,0.9447176050778178
+15503,What is the intuitive explanation of Extreme Gradient Boosting?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15503,What is the intuitive explanation of Extreme Gradient Boosting?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+15503,What is the intuitive explanation of Extreme Gradient Boosting?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15569,Which citizenship will a child get if it gets delivered mid air during an international flight?,TF-IDF,3,10,0.2,0.6666666666666666,0.19444444444444442,0.3333333333333333,0.38268031849431083
+15569,Which citizenship will a child get if it gets delivered mid air during an international flight?,BM25,3,10,0.2,0.6666666666666666,0.19444444444444442,0.25,0.36926780146674987
+15569,Which citizenship will a child get if it gets delivered mid air during an international flight?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.24444444444444446,0.3333333333333333,0.41618115554873086
+15626,"How is aeronautical engineer in Hindustan University, Chennai?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15626,"How is aeronautical engineer in Hindustan University, Chennai?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15626,"How is aeronautical engineer in Hindustan University, Chennai?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15649,Will I lose weight by only drinking water?,TF-IDF,5,10,0.3,0.6,0.6,1.0,0.7227265726449519
+15649,Will I lose weight by only drinking water?,BM25,5,10,0.4,0.8,0.7,1.0,0.8297197050122157
+15649,Will I lose weight by only drinking water?,Hybrid-RRF,5,10,0.3,0.6,0.6,1.0,0.7227265726449519
+15674,What is the most expensive wine in the world?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15674,What is the most expensive wine in the world?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15674,What is the most expensive wine in the world?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15794,What's the difference between monitors and reference headphones?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+15794,What's the difference between monitors and reference headphones?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+15794,What's the difference between monitors and reference headphones?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+15828,What is the job of an IES?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+15828,What is the job of an IES?,BM25,1,10,0.1,1.0,0.1,0.1,0.2890648263178879
+15828,What is the job of an IES?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+15852,What are good ways to learn how to improve web development?,TF-IDF,7,10,0.3,0.42857142857142855,0.146031746031746,0.5,0.3356307577263269
+15852,What are good ways to learn how to improve web development?,BM25,7,10,0.1,0.14285714285714285,0.047619047619047616,0.3333333333333333,0.13743816645714543
+15852,What are good ways to learn how to improve web development?,Hybrid-RRF,7,10,0.2,0.2857142857142857,0.10714285714285714,0.5,0.26014148548235916
+15867,How did rama die?,TF-IDF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+15867,How did rama die?,BM25,3,10,0.2,0.6666666666666666,0.5,1.0,0.6713860725233041
+15867,How did rama die?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.4166666666666667,1.0,0.617319681505689
+15919,"Why is it that every time I ask Quora a question, it tells me to edit it, proofread it, or check its grammar?",TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+15919,"Why is it that every time I ask Quora a question, it tells me to edit it, proofread it, or check its grammar?",BM25,2,10,0.2,1.0,1.0,1.0,1.0
+15919,"Why is it that every time I ask Quora a question, it tells me to edit it, proofread it, or check its grammar?",Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+16028,Which are best places to visit in GOA during vacations?,TF-IDF,14,10,0.8,0.5714285714285714,0.8,1.0,0.8701249883466593
+16028,Which are best places to visit in GOA during vacations?,BM25,14,10,0.8,0.5714285714285714,0.78,1.0,0.8643145546088337
+16028,Which are best places to visit in GOA during vacations?,Hybrid-RRF,14,10,1.0,0.7142857142857143,1.0,1.0,1.0
+16046,Which is the best franchise business?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+16046,Which is the best franchise business?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16046,Which is the best franchise business?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+16057,What is the most emotional picture you've ever seen?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+16057,What is the most emotional picture you've ever seen?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+16057,What is the most emotional picture you've ever seen?,Hybrid-RRF,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+16175,Which is the best book by John green and why?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+16175,Which is the best book by John green and why?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+16175,Which is the best book by John green and why?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+16211,What are the best websites for making money online?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+16211,What are the best websites for making money online?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+16211,What are the best websites for making money online?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+16212,Is yoga really beneficial for everyone?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+16212,Is yoga really beneficial for everyone?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16212,Is yoga really beneficial for everyone?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+16383,When did Jayalalitha actually die?,TF-IDF,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+16383,When did Jayalalitha actually die?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+16383,When did Jayalalitha actually die?,Hybrid-RRF,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+16455,What makes The Hindu so special that it is the only newspaper which is recommended for UPSC aspirants?,TF-IDF,2,10,0.2,1.0,0.6428571428571428,1.0,0.8175295903539445
+16455,What makes The Hindu so special that it is the only newspaper which is recommended for UPSC aspirants?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+16455,What makes The Hindu so special that it is the only newspaper which is recommended for UPSC aspirants?,Hybrid-RRF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+16530,Does Facebook pay for videos like YouTube?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+16530,Does Facebook pay for videos like YouTube?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+16530,Does Facebook pay for videos like YouTube?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+16542,What is NAFTA and why was it created?,TF-IDF,2,10,0.2,1.0,0.3611111111111111,0.5,0.5714285040141098
+16542,What is NAFTA and why was it created?,BM25,2,10,0.2,1.0,0.5,0.5,0.6509209298071326
+16542,What is NAFTA and why was it created?,Hybrid-RRF,2,10,0.2,1.0,0.39285714285714285,0.5,0.5912352048230277
+16569,What are your views on the new released iPhone 7 and iPhone 7 plus?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+16569,What are your views on the new released iPhone 7 and iPhone 7 plus?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16569,What are your views on the new released iPhone 7 and iPhone 7 plus?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+16590,What do astronauts aboard ISS do during a solar storm?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+16590,What do astronauts aboard ISS do during a solar storm?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16590,What do astronauts aboard ISS do during a solar storm?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+16597,Is Asperger's Syndrome Autism?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+16597,Is Asperger's Syndrome Autism?,BM25,2,10,0.2,1.0,0.625,1.0,0.8065735963827293
+16597,Is Asperger's Syndrome Autism?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+16629,With what programming languages or frameworks are most of the current startups built upon?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+16629,With what programming languages or frameworks are most of the current startups built upon?,BM25,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+16629,With what programming languages or frameworks are most of the current startups built upon?,Hybrid-RRF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+16709,What are some cultural differences between Spain and Portugal?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+16709,What are some cultural differences between Spain and Portugal?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16709,What are some cultural differences between Spain and Portugal?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+16719,Should rapist be given death penalty?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+16719,Should rapist be given death penalty?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+16719,Should rapist be given death penalty?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+16911,How do popcorn kernels pop?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+16911,How do popcorn kernels pop?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+16911,How do popcorn kernels pop?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+17182,Where can I get best DJs for School Discos in Sydney?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+17182,Where can I get best DJs for School Discos in Sydney?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+17182,Where can I get best DJs for School Discos in Sydney?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+17262,Should I switch to iPhone 7 Plus from iPhone 6S Plus?,TF-IDF,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+17262,Should I switch to iPhone 7 Plus from iPhone 6S Plus?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17262,Should I switch to iPhone 7 Plus from iPhone 6S Plus?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17285,Where can I find a legitimate Nintendo 3DS emulator?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17285,Where can I find a legitimate Nintendo 3DS emulator?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17285,Where can I find a legitimate Nintendo 3DS emulator?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17300,What is lean manufacturing?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+17300,What is lean manufacturing?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17300,What is lean manufacturing?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+17357,What are the places yet to be discovered on Earth?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+17357,What are the places yet to be discovered on Earth?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17357,What are the places yet to be discovered on Earth?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+17413,What are the most amazing conversations with Google Assistant?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+17413,What are the most amazing conversations with Google Assistant?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+17413,What are the most amazing conversations with Google Assistant?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+17489,Why do Good People always suffer?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+17489,Why do Good People always suffer?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+17489,Why do Good People always suffer?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+17522,How would I know if a guy has a crush on me?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+17522,How would I know if a guy has a crush on me?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+17522,How would I know if a guy has a crush on me?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+17543,"Which is best for a Royal Enfield Electra, a short bottle silencer with glass wool or without? What is glasswool?",TF-IDF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+17543,"Which is best for a Royal Enfield Electra, a short bottle silencer with glass wool or without? What is glasswool?",BM25,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+17543,"Which is best for a Royal Enfield Electra, a short bottle silencer with glass wool or without? What is glasswool?",Hybrid-RRF,2,10,0.2,1.0,0.8333333333333333,1.0,0.9197207891481876
+17608,How can webstudy csr funding online?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+17608,How can webstudy csr funding online?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17608,How can webstudy csr funding online?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+17670,Which is the best short story on friendship?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+17670,Which is the best short story on friendship?,BM25,2,10,0.2,1.0,0.7,1.0,0.8503449055347546
+17670,Which is the best short story on friendship?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+17688,What are the funniest and most creative ways to propose for marriage?,TF-IDF,3,10,0.2,0.6666666666666666,0.5,1.0,0.6713860725233041
+17688,What are the funniest and most creative ways to propose for marriage?,BM25,3,10,0.2,0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+17688,What are the funniest and most creative ways to propose for marriage?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.5555555555555555,1.0,0.7039180890341347
+17809,What would be the best firearm and caliber for concealed carry?,TF-IDF,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+17809,What would be the best firearm and caliber for concealed carry?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+17809,What would be the best firearm and caliber for concealed carry?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+17811,Why do so many people ask questions on Quora that can be easily answered by any number of legitimate sources on the Web? Have they not heard of Google or Bing?,TF-IDF,75,10,0.9,0.12,0.8354365079365079,1.0,0.914856882358379
+17811,Why do so many people ask questions on Quora that can be easily answered by any number of legitimate sources on the Web? Have they not heard of Google or Bing?,BM25,75,10,0.8,0.10666666666666667,0.6818253968253967,1.0,0.8205228949141826
+17811,Why do so many people ask questions on Quora that can be easily answered by any number of legitimate sources on the Web? Have they not heard of Google or Bing?,Hybrid-RRF,75,10,0.8,0.10666666666666667,0.7004365079365078,1.0,0.8263333286520083
+17817,Is Xiaomi Mi5 32 Gb worth buying ?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17817,Is Xiaomi Mi5 32 Gb worth buying ?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17817,Is Xiaomi Mi5 32 Gb worth buying ?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+17832,What is one of life's simplest pleasures?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+17832,What is one of life's simplest pleasures?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+17832,What is one of life's simplest pleasures?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+17883,Could I still be pregnant?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+17883,Could I still be pregnant?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17883,Could I still be pregnant?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+17890,Who are the most beautiful porn stars?,TF-IDF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+17890,Who are the most beautiful porn stars?,BM25,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+17890,Who are the most beautiful porn stars?,Hybrid-RRF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+17902,How do I hide my friend list on Facebook?,TF-IDF,3,10,0.3,1.0,0.7000000000000001,1.0,0.8529278650606567
+17902,How do I hide my friend list on Facebook?,BM25,3,10,0.3,1.0,0.42063492063492064,0.3333333333333333,0.5931729515195112
+17902,How do I hide my friend list on Facebook?,Hybrid-RRF,3,10,0.3,1.0,0.6666666666666666,1.0,0.8385465274895063
+17920,What are the best places to travel to in Europe?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+17920,What are the best places to travel to in Europe?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+17920,What are the best places to travel to in Europe?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+17983,Is there a website dedicated to customer complaints?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+17983,Is there a website dedicated to customer complaints?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+17983,Is there a website dedicated to customer complaints?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+18125,Why was Venice (Venizia) built on a swamp?,TF-IDF,3,10,0.2,0.6666666666666666,0.39999999999999997,1.0,0.6049306994552042
+18125,Why was Venice (Venizia) built on a swamp?,BM25,3,10,0.2,0.6666666666666666,0.40740740740740744,1.0,0.6105456988825855
+18125,Why was Venice (Venizia) built on a swamp?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.40740740740740744,1.0,0.6105456988825855
+18142,Which one is the best to choose: smart work or hard work?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+18142,Which one is the best to choose: smart work or hard work?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+18142,Which one is the best to choose: smart work or hard work?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+18176,How do I know if someone loves you?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+18176,How do I know if someone loves you?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+18176,How do I know if someone loves you?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+18219,What are some very interesting Wikipedia articles?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+18219,What are some very interesting Wikipedia articles?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+18219,What are some very interesting Wikipedia articles?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+18318,Is there bull sperms in red bull?,TF-IDF,6,10,0.6,1.0,0.9333333333333332,1.0,0.9796825595768971
+18318,Is there bull sperms in red bull?,BM25,6,10,0.6,1.0,0.9444444444444445,1.0,0.983303248698947
+18318,Is there bull sperms in red bull?,Hybrid-RRF,6,10,0.6,1.0,0.9444444444444445,1.0,0.983303248698947
+18365,What's the function of cell membrane?,TF-IDF,7,10,0.6,0.8571428571428571,0.836734693877551,1.0,0.9020870746500321
+18365,What's the function of cell membrane?,BM25,7,10,0.6,0.8571428571428571,0.7365079365079364,1.0,0.8663280500531261
+18365,What's the function of cell membrane?,Hybrid-RRF,7,10,0.6,0.8571428571428571,0.8214285714285714,1.0,0.8971754588393882
+18408,Will Quora Moderation explain why a particular user was banned?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+18408,Will Quora Moderation explain why a particular user was banned?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+18408,Will Quora Moderation explain why a particular user was banned?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+18427,How can you make stretch marks go away?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+18427,How can you make stretch marks go away?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+18427,How can you make stretch marks go away?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+18463,"If you traveled back in time, at what point would you no longer be able to understand English speakers?",TF-IDF,7,10,0.3,0.42857142857142855,0.42857142857142855,1.0,0.5857421563596757
+18463,"If you traveled back in time, at what point would you no longer be able to understand English speakers?",BM25,7,10,0.5,0.7142857142857143,0.673469387755102,1.0,0.7957503936198023
+18463,"If you traveled back in time, at what point would you no longer be able to understand English speakers?",Hybrid-RRF,7,10,0.4,0.5714285714285714,0.4920634920634921,1.0,0.6684881776649958
+18494,Impacts of poor study skills to studence performance?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+18494,Impacts of poor study skills to studence performance?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+18494,Impacts of poor study skills to studence performance?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+18556,How do shock collars hurt dogs if not used properly?,TF-IDF,3,10,0.3,1.0,1.0,1.0,1.0
+18556,How do shock collars hurt dogs if not used properly?,BM25,3,10,0.3,1.0,1.0,1.0,1.0
+18556,How do shock collars hurt dogs if not used properly?,Hybrid-RRF,3,10,0.3,1.0,1.0,1.0,1.0
+18595,What is human body made up of?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+18595,What is human body made up of?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+18595,What is human body made up of?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+18740,What are the best chatting websites?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+18740,What are the best chatting websites?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+18740,What are the best chatting websites?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+18835,How tall is the Empire State Building?,TF-IDF,2,10,0.2,1.0,0.6,1.0,0.7903864795495061
+18835,How tall is the Empire State Building?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+18835,How tall is the Empire State Building?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+18855,I’m 15. Is it too late to start gymnastics?,TF-IDF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+18855,I’m 15. Is it too late to start gymnastics?,BM25,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+18855,I’m 15. Is it too late to start gymnastics?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+18856,How do I start gymnastics?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+18856,How do I start gymnastics?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+18856,How do I start gymnastics?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19021,Why is Richard Muller so famous?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19021,Why is Richard Muller so famous?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19021,Why is Richard Muller so famous?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19139,How do I improve on my public speaking skills?,TF-IDF,10,10,0.2,0.2,0.2,1.0,0.3589542101716347
+19139,How do I improve on my public speaking skills?,BM25,10,10,0.3,0.3,0.26,1.0,0.4440973278132557
+19139,How do I improve on my public speaking skills?,Hybrid-RRF,10,10,0.2,0.2,0.2,1.0,0.3589542101716347
+19276,Are Royal Enfield Tanks hand painted?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+19276,Are Royal Enfield Tanks hand painted?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+19276,Are Royal Enfield Tanks hand painted?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+19296,What is the difference between a basis point and a pip (percentage in point)?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19296,What is the difference between a basis point and a pip (percentage in point)?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19296,What is the difference between a basis point and a pip (percentage in point)?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19324,Who writes Modi's speeches?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19324,Who writes Modi's speeches?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19324,Who writes Modi's speeches?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19349,Which language should I learn by myself first: Russian or Spanish?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19349,Which language should I learn by myself first: Russian or Spanish?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+19349,Which language should I learn by myself first: Russian or Spanish?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19364,What is the difference between an ideal gas and a real gas?,TF-IDF,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+19364,What is the difference between an ideal gas and a real gas?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+19364,What is the difference between an ideal gas and a real gas?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+19377,What is the hardest musical instrument to play?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19377,What is the hardest musical instrument to play?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19377,What is the hardest musical instrument to play?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19462,"I am an undergraduate. All my friends smoke, but I don't. Am I missing something?",TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+19462,"I am an undergraduate. All my friends smoke, but I don't. Am I missing something?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19462,"I am an undergraduate. All my friends smoke, but I don't. Am I missing something?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19498,How do I preserve driftwood?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19498,How do I preserve driftwood?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19498,How do I preserve driftwood?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19597,What is the difference between IT and COE courses at NSIT or DTU?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19597,What is the difference between IT and COE courses at NSIT or DTU?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19597,What is the difference between IT and COE courses at NSIT or DTU?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19762,Why the greatest empires in Indian history are centered around Bihar?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19762,Why the greatest empires in Indian history are centered around Bihar?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19762,Why the greatest empires in Indian history are centered around Bihar?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19823,What are the differences between data analytics and data science?,TF-IDF,2,10,0.1,0.5,0.25,0.5,0.38685280723454163
+19823,What are the differences between data analytics and data science?,BM25,2,10,0.1,0.5,0.1,0.2,0.23719771276929622
+19823,What are the differences between data analytics and data science?,Hybrid-RRF,2,10,0.1,0.5,0.125,0.25,0.2640681225725909
+19859,Which is the best kids tablet available in the Indian market?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19859,Which is the best kids tablet available in the Indian market?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19859,Which is the best kids tablet available in the Indian market?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19860,What can be used as a substitute for cumin?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+19860,What can be used as a substitute for cumin?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+19860,What can be used as a substitute for cumin?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+19878,What is a boiler?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+19878,What is a boiler?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+19878,What is a boiler?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+19918,What is an internship and the types of internship?,TF-IDF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+19918,What is an internship and the types of internship?,BM25,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+19918,What is an internship and the types of internship?,Hybrid-RRF,2,10,0.1,0.5,0.16666666666666666,0.3333333333333333,0.3065735963827292
+20006,What are the Black Hat SEO techniques?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+20006,What are the Black Hat SEO techniques?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+20006,What are the Black Hat SEO techniques?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+20056,What are the fundamental rights and duties of an Indian citizen?,TF-IDF,3,10,0.3,1.0,0.8666666666666667,1.0,0.9469024295259745
+20056,What are the fundamental rights and duties of an Indian citizen?,BM25,3,10,0.3,1.0,0.7222222222222222,1.0,0.8710785440003369
+20056,What are the fundamental rights and duties of an Indian citizen?,Hybrid-RRF,3,10,0.3,1.0,0.8055555555555555,1.0,0.9060254355346823
+20156,Who pays for dinner on a date?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+20156,Who pays for dinner on a date?,BM25,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+20156,Who pays for dinner on a date?,Hybrid-RRF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+20192,"What is the historical reason the British navy, air force and marines ""Royal,"" but not the army? When did the navy become ""royal"" or the army stop?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20192,"What is the historical reason the British navy, air force and marines ""Royal,"" but not the army? When did the navy become ""royal"" or the army stop?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20192,"What is the historical reason the British navy, air force and marines ""Royal,"" but not the army? When did the navy become ""royal"" or the army stop?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20216,What can you teach me?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+20216,What can you teach me?,BM25,2,10,0.0,0.0,0.0,0.0,0.0
+20216,What can you teach me?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+20372,What are some examples of common sense or presence of mind?,TF-IDF,16,10,1.0,0.625,1.0,1.0,1.0
+20372,What are some examples of common sense or presence of mind?,BM25,16,10,1.0,0.625,1.0,1.0,1.0
+20372,What are some examples of common sense or presence of mind?,Hybrid-RRF,16,10,1.0,0.625,1.0,1.0,1.0
+20456,How can I find my passion career?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+20456,How can I find my passion career?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+20456,How can I find my passion career?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+20483,What is the technical support phone number for Linksys routers?,TF-IDF,3,10,0.3,1.0,0.6388888888888888,0.5,0.7328286204777911
+20483,What is the technical support phone number for Linksys routers?,BM25,3,10,0.3,1.0,0.6388888888888888,0.5,0.7328286204777911
+20483,What is the technical support phone number for Linksys routers?,Hybrid-RRF,3,10,0.3,1.0,0.6388888888888888,0.5,0.7328286204777911
+20508,Was Leonardo da Vinci a German?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20508,Was Leonardo da Vinci a German?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20508,Was Leonardo da Vinci a German?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20537,How GST will affect Indian economy after it is enacted?,TF-IDF,24,10,0.6,0.25,0.30603174603174604,0.3333333333333333,0.48647145024996696
+20537,How GST will affect Indian economy after it is enacted?,BM25,24,10,0.6,0.25,0.28055555555555556,0.25,0.4576359845799652
+20537,How GST will affect Indian economy after it is enacted?,Hybrid-RRF,24,10,0.6,0.25,0.2876984126984127,0.25,0.46156868474254786
+20551,Why does a computer need Windows Firewall?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20551,Why does a computer need Windows Firewall?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+20551,Why does a computer need Windows Firewall?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20575,How can the sum of all natural numbers be -1/12?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+20575,How can the sum of all natural numbers be -1/12?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+20575,How can the sum of all natural numbers be -1/12?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+20609,What are peripheral pulses and how do they work?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+20609,What are peripheral pulses and how do they work?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+20609,What are peripheral pulses and how do they work?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+20631,What is the best high school physics textbook?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20631,What is the best high school physics textbook?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20631,What is the best high school physics textbook?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20654,What will happen to the outer gas giants when our sun is in its red giant phase?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20654,What will happen to the outer gas giants when our sun is in its red giant phase?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20654,What will happen to the outer gas giants when our sun is in its red giant phase?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20661,How do I become motivational speaker?,TF-IDF,3,10,0.3,1.0,0.9166666666666666,1.0,0.9674679834891693
+20661,How do I become motivational speaker?,BM25,3,10,0.3,1.0,0.9166666666666666,1.0,0.9674679834891693
+20661,How do I become motivational speaker?,Hybrid-RRF,3,10,0.3,1.0,0.9166666666666666,1.0,0.9674679834891693
+20693,"Other than humans, is there any other animal or plant species that kills or hunts for the fun of it?",TF-IDF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+20693,"Other than humans, is there any other animal or plant species that kills or hunts for the fun of it?",BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+20693,"Other than humans, is there any other animal or plant species that kills or hunts for the fun of it?",Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+20762,How can I earn money from an online job?,TF-IDF,3,10,0.3,1.0,1.0,1.0,1.0
+20762,How can I earn money from an online job?,BM25,3,10,0.3,1.0,1.0,1.0,1.0
+20762,How can I earn money from an online job?,Hybrid-RRF,3,10,0.3,1.0,1.0,1.0,1.0
+20843,What is the difference between graphs and charts?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+20843,What is the difference between graphs and charts?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+20843,What is the difference between graphs and charts?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+20879,How are proteins produced?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20879,How are proteins produced?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20879,How are proteins produced?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+20894,How did Duryodhan react when he came to know that Karna was Pandava's brother?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+20894,How did Duryodhan react when he came to know that Karna was Pandava's brother?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+20894,How did Duryodhan react when he came to know that Karna was Pandava's brother?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21054,What are the most popular Q&A on Quora?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+21054,What are the most popular Q&A on Quora?,BM25,1,10,0.1,1.0,0.1111111111111111,0.1111111111111111,0.3010299956639812
+21054,What are the most popular Q&A on Quora?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+21087,"What's classy if you’re rich, but trashy if you're poor?",TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+21087,"What's classy if you’re rich, but trashy if you're poor?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+21087,"What's classy if you’re rich, but trashy if you're poor?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21100,What is the difference between white hat ASO and black hat ASO?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+21100,What is the difference between white hat ASO and black hat ASO?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+21100,What is the difference between white hat ASO and black hat ASO?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21407,What is the best amplifier for a home theater?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+21407,What is the best amplifier for a home theater?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+21407,What is the best amplifier for a home theater?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+21605,Why do my friends ignore me?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+21605,Why do my friends ignore me?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+21605,Why do my friends ignore me?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+21670,How do I deal with emotionally abusive parents?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+21670,How do I deal with emotionally abusive parents?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+21670,How do I deal with emotionally abusive parents?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+21684,How is Hillary Clinton in real life?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+21684,How is Hillary Clinton in real life?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+21684,How is Hillary Clinton in real life?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+21708,What information (vaguely described of course) have you kept from your partner?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+21708,What information (vaguely described of course) have you kept from your partner?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+21708,What information (vaguely described of course) have you kept from your partner?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21748,How do I copy NetBeans' software from one system to another including the icon?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+21748,How do I copy NetBeans' software from one system to another including the icon?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+21748,How do I copy NetBeans' software from one system to another including the icon?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21808,What is that one thing you regret buying?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+21808,What is that one thing you regret buying?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+21808,What is that one thing you regret buying?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+21826,How do I pick my self back up after failure?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+21826,How do I pick my self back up after failure?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+21826,How do I pick my self back up after failure?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+21944,What are some best online coachings for SSC CGL?,TF-IDF,2,10,0.1,0.5,0.1,0.2,0.23719771276929622
+21944,What are some best online coachings for SSC CGL?,BM25,2,10,0.2,1.0,0.18333333333333335,0.16666666666666666,0.39564672360221187
+21944,What are some best online coachings for SSC CGL?,Hybrid-RRF,2,10,0.1,0.5,0.08333333333333333,0.16666666666666666,0.21840743681816419
+22048,Why is Hoopa from Pokemon popular in Thailand?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22048,Why is Hoopa from Pokemon popular in Thailand?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22048,Why is Hoopa from Pokemon popular in Thailand?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22177,How does iot work?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+22177,How does iot work?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22177,How does iot work?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22178,Why is pharmacognosy the mother of pharmacy?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22178,Why is pharmacognosy the mother of pharmacy?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22178,Why is pharmacognosy the mother of pharmacy?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22247,What are the advantages of binary code?,TF-IDF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+22247,What are the advantages of binary code?,BM25,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+22247,What are the advantages of binary code?,Hybrid-RRF,1,10,0.1,1.0,0.16666666666666666,0.16666666666666666,0.3562071871080222
+22260,"As a tourist, which city or country will you never go back to visit again?",TF-IDF,4,10,0.2,0.5,0.5,1.0,0.6366824387328317
+22260,"As a tourist, which city or country will you never go back to visit again?",BM25,4,10,0.2,0.5,0.5,1.0,0.6366824387328317
+22260,"As a tourist, which city or country will you never go back to visit again?",Hybrid-RRF,4,10,0.2,0.5,0.5,1.0,0.6366824387328317
+22320,"""Why choose a non technical job when you are from a technical background?"" how shall I answer these type of question in an interview.",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22320,"""Why choose a non technical job when you are from a technical background?"" how shall I answer these type of question in an interview.",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22320,"""Why choose a non technical job when you are from a technical background?"" how shall I answer these type of question in an interview.",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22340,How do I learn Wordpress Development as a Frontend Developer?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+22340,How do I learn Wordpress Development as a Frontend Developer?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+22340,How do I learn Wordpress Development as a Frontend Developer?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+22386,Which party has the best chance of victory in Punjab Assembly Election 2017?,TF-IDF,6,10,0.4,0.6666666666666666,0.5119047619047619,1.0,0.7021799053685303
+22386,Which party has the best chance of victory in Punjab Assembly Election 2017?,BM25,6,10,0.4,0.6666666666666666,0.45555555555555555,1.0,0.6720873970026143
+22386,Which party has the best chance of victory in Punjab Assembly Election 2017?,Hybrid-RRF,6,10,0.4,0.6666666666666666,0.4788359788359788,1.0,0.6854831540674773
+22530,What's the best way to become a good writer?,TF-IDF,5,10,0.4,0.8,0.4533333333333333,0.5,0.6217645772509411
+22530,What's the best way to become a good writer?,BM25,5,10,0.3,0.6,0.3,0.5,0.4808659172767282
+22530,What's the best way to become a good writer?,Hybrid-RRF,5,10,0.4,0.8,0.42000000000000004,0.5,0.5982528244568397
+22573,How is corn meal the same as corn flour?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22573,How is corn meal the same as corn flour?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22573,How is corn meal the same as corn flour?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22586,What kind of girls do boys really like?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+22586,What kind of girls do boys really like?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+22586,What kind of girls do boys really like?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+22601,Which team will win the 2018 World Cup?,TF-IDF,3,10,0.1,0.3333333333333333,0.16666666666666666,0.5,0.2960819109658652
+22601,Which team will win the 2018 World Cup?,BM25,3,10,0.2,0.6666666666666666,0.2222222222222222,0.3333333333333333,0.40179981797758046
+22601,Which team will win the 2018 World Cup?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.2619047619047619,0.5,0.4525081529734507
+22693,Why is reading a book considered by some to be better than watching a movie?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+22693,Why is reading a book considered by some to be better than watching a movie?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+22693,Why is reading a book considered by some to be better than watching a movie?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+22761,What is the biggest transformation you have witnessed?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22761,What is the biggest transformation you have witnessed?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22761,What is the biggest transformation you have witnessed?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22783,What are 10-20 random things about yourself?,TF-IDF,1,10,0.1,1.0,0.2,0.2,0.38685280723454163
+22783,What are 10-20 random things about yourself?,BM25,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+22783,What are 10-20 random things about yourself?,Hybrid-RRF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+22806,What is the difference between middle school and high school curriculum?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22806,What is the difference between middle school and high school curriculum?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22806,What is the difference between middle school and high school curriculum?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22815,How do I make my girlfriend happy when she is upset?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22815,How do I make my girlfriend happy when she is upset?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22815,How do I make my girlfriend happy when she is upset?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22851,Are there any cities in Texas that has a low level chance of tornadoes?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22851,Are there any cities in Texas that has a low level chance of tornadoes?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22851,Are there any cities in Texas that has a low level chance of tornadoes?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22924,What anime would you suggest I watch after watching death note?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22924,What anime would you suggest I watch after watching death note?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22924,What anime would you suggest I watch after watching death note?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+22983,What is the difference between a Marine and a Navy SEAL?,TF-IDF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+22983,What is the difference between a Marine and a Navy SEAL?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22983,What is the difference between a Marine and a Navy SEAL?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+22994,What's the difference between piece dyed and yarn dyed fabric? Is one better than the other?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+22994,What's the difference between piece dyed and yarn dyed fabric? Is one better than the other?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+22994,What's the difference between piece dyed and yarn dyed fabric? Is one better than the other?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23000,What is actually the quantum mechanical model of an atom?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23000,What is actually the quantum mechanical model of an atom?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23000,What is actually the quantum mechanical model of an atom?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23014,What are the chances of war between India and Pakistan and its effects on India's economy?,TF-IDF,17,10,0.5,0.29411764705882354,0.5,1.0,0.6489315753318465
+23014,What are the chances of war between India and Pakistan and its effects on India's economy?,BM25,17,10,0.6,0.35294117647058826,0.5383333333333333,1.0,0.7019727018777485
+23014,What are the chances of war between India and Pakistan and its effects on India's economy?,Hybrid-RRF,17,10,0.6,0.35294117647058826,0.549047619047619,1.0,0.7059054020403313
+23100,How much is the average monthly income required to live a reasonably comfortable life with a family of 4 in Mumbai?,TF-IDF,2,10,0.2,1.0,0.6428571428571428,1.0,0.8175295903539445
+23100,How much is the average monthly income required to live a reasonably comfortable life with a family of 4 in Mumbai?,BM25,2,10,0.2,1.0,0.75,1.0,0.8772153153380493
+23100,How much is the average monthly income required to live a reasonably comfortable life with a family of 4 in Mumbai?,Hybrid-RRF,2,10,0.2,1.0,0.7,1.0,0.8503449055347546
+23101,What's the easiest way to learn chinese?,TF-IDF,3,10,0.0,0.0,0.0,0.0,0.0
+23101,What's the easiest way to learn chinese?,BM25,3,10,0.0,0.0,0.0,0.0,0.0
+23101,What's the easiest way to learn chinese?,Hybrid-RRF,3,10,0.0,0.0,0.0,0.0,0.0
+23224,How does one know when a stock is overvalued or undervalued?,TF-IDF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+23224,How does one know when a stock is overvalued or undervalued?,BM25,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+23224,How does one know when a stock is overvalued or undervalued?,Hybrid-RRF,2,10,0.1,0.5,0.5,1.0,0.6131471927654584
+23253,"Are there any non-stop flights between Leeds and Ibiza, and what are Leeds main tourist attractions?",TF-IDF,4,10,0.4,1.0,0.8041666666666667,1.0,0.9047172294870751
+23253,"Are there any non-stop flights between Leeds and Ibiza, and what are Leeds main tourist attractions?",BM25,4,10,0.4,1.0,0.8541666666666666,1.0,0.9438661545147249
+23253,"Are there any non-stop flights between Leeds and Ibiza, and what are Leeds main tourist attractions?",Hybrid-RRF,4,10,0.4,1.0,0.8541666666666666,1.0,0.9438661545147249
+23269,What can be done to end caste based reservation system in India?,TF-IDF,8,10,0.0,0.0,0.0,0.0,0.0
+23269,What can be done to end caste based reservation system in India?,BM25,8,10,0.0,0.0,0.0,0.0,0.0
+23269,What can be done to end caste based reservation system in India?,Hybrid-RRF,8,10,0.0,0.0,0.0,0.0,0.0
+23399,How should I invest $40K?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+23399,How should I invest $40K?,BM25,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+23399,How should I invest $40K?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306
+23469,How do I transfer ola money to Bank?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23469,How do I transfer ola money to Bank?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23469,How do I transfer ola money to Bank?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23502,How do we use technology on a daily basis?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23502,How do we use technology on a daily basis?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23502,How do we use technology on a daily basis?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23585,"A girl in my class stares at me, but when I look into her eyes she gets startled and removes her gaze and we do not talk. What should I do?",TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+23585,"A girl in my class stares at me, but when I look into her eyes she gets startled and removes her gaze and we do not talk. What should I do?",BM25,1,10,0.0,0.0,0.0,0.0,0.0
+23585,"A girl in my class stares at me, but when I look into her eyes she gets startled and removes her gaze and we do not talk. What should I do?",Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+23612,How can I prepare for the CAT in 3 months?,TF-IDF,2,10,0.0,0.0,0.0,0.0,0.0
+23612,How can I prepare for the CAT in 3 months?,BM25,2,10,0.1,0.5,0.05555555555555555,0.1111111111111111,0.18457569677956817
+23612,How can I prepare for the CAT in 3 months?,Hybrid-RRF,2,10,0.0,0.0,0.0,0.0,0.0
+23633,"I help others to make them happy so that my mind will experience happiness as well, is it a selfish act?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23633,"I help others to make them happy so that my mind will experience happiness as well, is it a selfish act?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23633,"I help others to make them happy so that my mind will experience happiness as well, is it a selfish act?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23681,What's the best planet?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23681,What's the best planet?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23681,What's the best planet?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23731,What are the best anime hentai sites?,TF-IDF,3,10,0.1,0.3333333333333333,0.16666666666666666,0.5,0.2960819109658652
+23731,What are the best anime hentai sites?,BM25,3,10,0.2,0.6666666666666666,0.4166666666666667,1.0,0.617319681505689
+23731,What are the best anime hentai sites?,Hybrid-RRF,3,10,0.2,0.6666666666666666,0.4166666666666667,1.0,0.617319681505689
+23734,Why do gender inequalities exist?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+23734,Why do gender inequalities exist?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23734,Why do gender inequalities exist?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23780,When is the Winds of Winter coming out?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+23780,When is the Winds of Winter coming out?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+23780,When is the Winds of Winter coming out?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+23799,When will the moon won't be longer a satellite of the earth?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+23799,When will the moon won't be longer a satellite of the earth?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+23799,When will the moon won't be longer a satellite of the earth?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+23810,How do I become an all around smart person?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+23810,How do I become an all around smart person?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23810,How do I become an all around smart person?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+23933,What is faster the speed of light or the speed of sight?,TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+23933,What is faster the speed of light or the speed of sight?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+23933,What is faster the speed of light or the speed of sight?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+23939,Why am I able to stand the smell of my own feces but not others?,TF-IDF,1,10,0.1,1.0,0.14285714285714285,0.14285714285714285,0.3333333333333333
+23939,Why am I able to stand the smell of my own feces but not others?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+23939,Why am I able to stand the smell of my own feces but not others?,Hybrid-RRF,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+23952,How many times we can we masturbate in a week?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+23952,How many times we can we masturbate in a week?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+23952,How many times we can we masturbate in a week?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+24050,Which one is better to adopt - solid or hollow shaft?,TF-IDF,3,10,0.3,1.0,0.5888888888888889,0.5,0.7122630665145961
+24050,Which one is better to adopt - solid or hollow shaft?,BM25,3,10,0.3,1.0,0.5888888888888889,0.5,0.7122630665145961
+24050,Which one is better to adopt - solid or hollow shaft?,Hybrid-RRF,3,10,0.3,1.0,0.5888888888888889,0.5,0.7122630665145961
+24099,How can anyone learn how to draw?,TF-IDF,6,10,0.4,0.6666666666666666,0.4694444444444444,1.0,0.671699100259999
+24099,How can anyone learn how to draw?,BM25,6,10,0.3,0.5,0.20555555555555557,0.3333333333333333,0.3761529544118812
+24099,How can anyone learn how to draw?,Hybrid-RRF,6,10,0.3,0.5,0.26666666666666666,0.5,0.43830722522726884
+24150,What does it take to have charisma?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24150,What does it take to have charisma?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24150,What does it take to have charisma?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24269,What should I know before joining the National Guard?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24269,What should I know before joining the National Guard?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24269,What should I know before joining the National Guard?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24281,What should I write in my blog?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24281,What should I write in my blog?,BM25,1,10,0.1,1.0,0.3333333333333333,0.3333333333333333,0.5
+24281,What should I write in my blog?,Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+24404,Why can’t matter be created or destroyed?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24404,Why can’t matter be created or destroyed?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24404,Why can’t matter be created or destroyed?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24432,What's the best ride at Universal Studios Hollywood?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24432,What's the best ride at Universal Studios Hollywood?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24432,What's the best ride at Universal Studios Hollywood?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24536,Which porn site is the best?,TF-IDF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+24536,Which porn site is the best?,BM25,3,10,0.2,0.6666666666666666,0.4444444444444444,1.0,0.6364391809889587
+24536,Which porn site is the best?,Hybrid-RRF,3,10,0.1,0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+24556,"If an electron has a charge of -1 and some quarks have fractional charge, what is charge?",TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24556,"If an electron has a charge of -1 and some quarks have fractional charge, what is charge?",BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24556,"If an electron has a charge of -1 and some quarks have fractional charge, what is charge?",Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24586,Will computers be able to have dreams or have any level of subconsciousness in the future?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24586,Will computers be able to have dreams or have any level of subconsciousness in the future?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24586,Will computers be able to have dreams or have any level of subconsciousness in the future?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24612,Is there anyone else who thinks Star Wars is overrated?,TF-IDF,2,10,0.2,1.0,1.0,1.0,1.0
+24612,Is there anyone else who thinks Star Wars is overrated?,BM25,2,10,0.2,1.0,1.0,1.0,1.0
+24612,Is there anyone else who thinks Star Wars is overrated?,Hybrid-RRF,2,10,0.2,1.0,1.0,1.0,1.0
+24620,What are the differences between marketing and management?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24620,What are the differences between marketing and management?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24620,What are the differences between marketing and management?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24638,In what ways microorganisms are useful?,TF-IDF,1,10,0.0,0.0,0.0,0.0,0.0
+24638,In what ways microorganisms are useful?,BM25,1,10,0.0,0.0,0.0,0.0,0.0
+24638,In what ways microorganisms are useful?,Hybrid-RRF,1,10,0.0,0.0,0.0,0.0,0.0
+24683,"The Moon orbits the Earth, and the Earth orbits the Sun. What does the Sun orbit?",TF-IDF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+24683,"The Moon orbits the Earth, and the Earth orbits the Sun. What does the Sun orbit?",BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+24683,"The Moon orbits the Earth, and the Earth orbits the Sun. What does the Sun orbit?",Hybrid-RRF,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+24694,How hard is it to crack IES?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24694,How hard is it to crack IES?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24694,How hard is it to crack IES?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24737,What made you happy today?,TF-IDF,1,10,0.1,1.0,1.0,1.0,1.0
+24737,What made you happy today?,BM25,1,10,0.1,1.0,1.0,1.0,1.0
+24737,What made you happy today?,Hybrid-RRF,1,10,0.1,1.0,1.0,1.0,1.0
+24751,Can onion juice help for regrowth of hair?,TF-IDF,2,10,0.1,0.5,0.0625,0.125,0.19342640361727081
+24751,Can onion juice help for regrowth of hair?,BM25,2,10,0.1,0.5,0.07142857142857142,0.14285714285714285,0.20438239758848611
+24751,Can onion juice help for regrowth of hair?,Hybrid-RRF,2,10,0.1,0.5,0.07142857142857142,0.14285714285714285,0.20438239758848611
+24781,Does taking more AP classes give you a better chance of getting into a top school?,TF-IDF,1,10,0.1,1.0,0.125,0.125,0.31546487678572877
+24781,Does taking more AP classes give you a better chance of getting into a top school?,BM25,1,10,0.1,1.0,0.5,0.5,0.6309297535714575
+24781,Does taking more AP classes give you a better chance of getting into a top school?,Hybrid-RRF,1,10,0.1,1.0,0.25,0.25,0.43067655807339306

@@ -1,0 +1,35 @@
+{
+    "title": "Cached TF-IDF vs BM25 vs Hybrid-RRF Offline Evaluation",
+    "evaluation_type": "Offline Evaluation using Retrieval Cache",
+    "top_k": 10,
+    "max_queries": 500,
+    "evaluated_queries_count": 500,
+    "cache_top_k": 100,
+    "candidate_pool_size": 100,
+    "rrf_k": 60,
+    "models": {
+        "TF-IDF": {
+            "precision@10": 0.13840000000000027,
+            "recall@10": 0.7455916931371044,
+            "map@10": 0.5891852258125474,
+            "mrr@10": 0.6795031746031746,
+            "ndcg@10": 0.6547871065986539
+        },
+        "BM25": {
+            "precision@10": 0.1424000000000002,
+            "recall@10": 0.7684081315983243,
+            "map@10": 0.6133721900982615,
+            "mrr@10": 0.6947523809523806,
+            "ndcg@10": 0.6772498197128084
+        },
+        "Hybrid-RRF": {
+            "precision@10": 0.14380000000000015,
+            "recall@10": 0.7675000901769412,
+            "map@10": 0.6097582133408918,
+            "mrr@10": 0.6992015873015872,
+            "ndcg@10": 0.6760284159696063
+        }
+    },
+    "note": "This evaluation reads precomputed TF-IDF and BM25 ranked results from retrieval_cache instead of recomputing retrieval scores. Hybrid-RRF is computed from cached ranked doc_ids using Reciprocal Rank Fusion.",
+    "created_at": "2026-06-15T16:39:16"
+}
